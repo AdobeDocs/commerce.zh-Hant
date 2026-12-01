@@ -239,7 +239,7 @@ PDP擴充不依賴AI爬蟲與個別變體選取器互動，而是提供相關產
 
 ## 開始準備您的店面以進行AI驅動的產品探索
 
-探索Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)中的[功能以開始：
+探索Adobe Commerce[&#128279;](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)中的功能以開始：
 
 - [產品詳細資料頁面擴充](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment)：讓AI爬蟲可存取結構化產品特性。
 - [目錄擴充](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)：改善產品名稱和說明，以更符合購物者意圖。
