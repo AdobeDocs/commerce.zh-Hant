@@ -22,7 +22,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->本指南涵蓋整合的Commerce方面。 如需[!DNL Adobe Brand Visibility]的一般資訊，請參閱[[!DNL Adobe Brand Visibility] 檔案](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)。
+>本指南涵蓋整合的Commerce方面。 如需[!DNL Adobe Brand Visibility]的一般資訊，請參閱[[!DNL Adobe Brand Visibility] 檔案](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/home)。
 
 ## 本指南的適用對象 {#who-this-is-for}
 
@@ -38,7 +38,7 @@ ht-degree: 1%
 | --- | --- | --- |
 | 哪些變更 | 產品名稱和說明 | 具有結構化產品資料的產品頁面的AI面臨版本 |
 | 誰看到它 | 每個使用您目錄之頻道上的所有人 | 僅限AI代理程式。 購物者看不到您的頁面有任何變更。 |
-| 傳遞方式 | 寫入您的目錄（請參閱下表） | 在Edge[&#128279;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)在內容傳遞網路(CDN)邊緣最佳化 |
+| 傳遞方式 | 寫入您的目錄（請參閱下表） | 在Edge[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/resources/optimize-at-edge/overview)在內容傳遞網路(CDN)邊緣最佳化 |
 
 ## 支援的目錄來源 {#supported-sources}
 

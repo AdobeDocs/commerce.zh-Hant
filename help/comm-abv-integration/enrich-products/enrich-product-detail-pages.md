@@ -28,11 +28,11 @@ ht-degree: 0%
 
 產品詳細資料頁面(PDP)擴充機會會尋找AI代理程式無法存取已連線目錄中所有可用產品詳細資料的產品頁面。 它會比較AI代理程式可讀取的店面內容與您的目錄資料，並顯示缺少的屬性、變體和產品特性。
 
-部署PDP最佳化時，會透過CDN Edge的Edge [&#128279;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)的最佳化傳遞，並僅提供給AI代理程式。 購物者看到您的頁面未變更，並且您的目錄、店面程式碼和商務後端未修改。
+部署PDP最佳化時，會透過CDN Edge的Edge [&#128279;](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/resources/optimize-at-edge/overview)的最佳化傳遞，並僅提供給AI代理程式。 購物者看到您的頁面未變更，並且您的目錄、店面程式碼和商務後端未修改。
 
 每個[目錄來源](../overview.md#supported-sources)的PDP擴充運作方式相同。
 
-若要檢閱和部署建議，請參閱[!DNL Adobe Brand Visibility]檔案中的[豐富產品詳細資料頁面](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages)。
+若要檢閱和部署建議，請參閱[!DNL Adobe Brand Visibility]檔案中的[豐富產品詳細資料頁面](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages)。
 
 ## 驗證已部署的最佳化 {#verify}
 

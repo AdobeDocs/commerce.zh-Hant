@@ -15,7 +15,7 @@ ht-degree: 0%
 | 商機 | 作用 | 核准的變更移至何處 |
 | --- | --- | --- |
 | [產品目錄擴充](enrich-product-catalog.md) | 建議使用較清楚的產品名稱和說明，但文案內容較細、含糊或不一致。 | 您的目錄。 目的地依存於您的[目錄來源](../overview.md#supported-sources)。 |
-| [產品詳細資料頁面擴充](enrich-product-detail-pages.md) | 識別AI代理無法在店面存取的產品詳細資訊。 | 透過[在Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)最佳化，提供給CDN邊緣的AI代理程式。 面向購物者的店面不變。 |
+| [產品詳細資料頁面擴充](enrich-product-detail-pages.md) | 識別AI代理無法在店面存取的產品詳細資訊。 | 透過[在Edge](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/resources/optimize-at-edge/overview)最佳化，提供給CDN邊緣的AI代理程式。 面向購物者的店面不變。 |
 
 ## 開啟Commerce商機 {#open-opportunities}
 
@@ -48,4 +48,4 @@ ht-degree: 0%
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-如需[!DNL Adobe Brand Visibility]介面中的檢閱、部署和復原步驟，請參閱[[!DNL Adobe Brand Visibility] 機會檔案](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)。
+如需[!DNL Adobe Brand Visibility]介面中的檢閱、部署和復原步驟，請參閱[[!DNL Adobe Brand Visibility] 機會檔案](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)。
