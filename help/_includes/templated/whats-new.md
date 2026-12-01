@@ -1,8 +1,8 @@
 ---
-source-git-commit: 6df83f027ef780ad13c7310fe4c47638ed072b8d
+source-git-commit: cc890d8ee9715cfa2ce24979d57626eb5504deb3
 workflow-type: tm+mt
-source-wordcount: '2047'
-ht-degree: 0%
+source-wordcount: '1999'
+ht-degree: 1%
 ---
 # 新功能範本
 
@@ -12,6 +12,8 @@ ht-degree: 0%
 
 | 說明 | 型別 | 日期/來源 |
 | --- | --- | --- |
+| 新增[銷售API指引](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/merchandising-services)，包含REST和GraphQL API的「開始使用」連結。 | 技術 | [2026年11月25日](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
+| 已新增Adobe Commerce as a Cloud Service的沙箱[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 發行說明 | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/6cc38f7099ab33ba06677e804dc42034995a8935) |
 | 更新&#x200B;_Adobe Commerce as a Cloud Service指南_，通知客戶現在已布建2026年11月18日之後上線的客戶專案，以搭配可撰寫的目錄資料模型使用銷售服務。 | 技術 | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/a3c7e121397281fae0b8e9fd05697d71243eeb9d) |
 | 已新增Adobe Commerce as a Cloud Service的生產[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 發行說明 | [2026年11月20日](https://github.com/AdobeDocs/commerce.en/commit/740feb6b01d0acc7c99fcbef5d91029d1a3cb15a) |
 | 已更新[AEM Assets整合設定指南](https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/get-started/setup-synchronization)，其中包含更清楚的設定指示、SKU比對指南，以及端對端驗證步驟。 釐清[產品視覺化權益界限](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/boundaries-limits#product-visuals-limits)，包括作者API存取、API導向的中繼資料整合，以及支援的大量作業與API型自動化之間的區別。 | 重大更新 | [2026年11月20日](https://github.com/AdobeDocs/commerce.en/commit/5e9c42e5c93ac81604aa38bf3e55c5df729650a0) |
@@ -47,5 +49,3 @@ ht-degree: 0%
 | Adobe Commerce Optimizer Connector指南<br/>已新增B2B的Adobe Commerce Optimizer Connector檔案：<br/> — 已更新[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/overview)和[設定Adobe Commerce](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/get-started/get-started)的聯結器，以交叉參考有關B2B Commerce的聯結器設定的資訊。<br/> — 已新增[B2B共用目錄投影](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection)主題，以說明Adobe B2B Commerce共用目錄如何同步至[!DNL Adobe Commerce Optimizer]。<br/> — 已新增[設定B2B Commerce的聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/get-started/get-started-b2b-shared-catalogs)，以說明擴充功能安裝和同步驗證。<br/> — 已新增主題[監控目錄檢視同步](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/catalog-view-sync-status)和[管理Adobe B2B Commerce的限制訪問金鑰](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/restricted-access-keys)。<br/>Adobe Commerce Optimizer使用手冊<br/> — 更新了[私有目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/private-catalog-view)和[限制訪問金鑰](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/restricted-access-keys)，以描述與現有手動流一起為B2B共用目錄自動配置金鑰和目錄檢視。 | 重大更新，新主題 | [2026年10月1日](https://github.com/AdobeDocs/commerce.en/commit/479c14c5f7da567510e344364b0b721ad73eba6f) |
 | 新增如何匯出[自訂產品型別](https://experienceleague.adobe.com/zh-hant/docs/commerce/saas-data-export/data-synchronization/custom-product-types)的相關資訊。 | 新主題 | [2026年9月30日](https://github.com/AdobeDocs/commerce.en/commit/2564e6acca899868795e73346d66964c59b0a56c) |
 | 已新增Adobe Commerce as a Cloud Service的沙箱[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 重大更新 | [2026年9月29日](https://github.com/AdobeDocs/commerce.en/commit/b1524825387c1d5fe061bdadf76f27b2f614879d) |
-| 新增在同步處理期間保留[自訂AEM影像角色](https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/synchronize/custom-match)的功能。 此外，已新增Adobe Commerce的功能，以[非同步檢查AEM Assets整合擴充功能更新](https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/get-started/check-for-updates)。 | 重大更新 | [2026年9月28日](https://github.com/AdobeDocs/commerce.en/commit/44272d96ca697d54cbbfbb9ed5a045da94652d75) |
-| 已修正[PaaS](https://experienceleague.adobe.com/zh-hant/docs/commerce/product-recommendations/boundaries-limits)和[Commerce Optimizer](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/recommendations/create)的產品建議檔案，其中不正確地指出不支援套件組合和分組的產品。 | 意見反應 | [2026年9月25日](https://github.com/AdobeDocs/commerce.en/commit/55b17947196acfa459934e4ee373469b84e16ea1) |
