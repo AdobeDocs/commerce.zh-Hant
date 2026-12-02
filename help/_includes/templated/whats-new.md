@@ -1,7 +1,7 @@
 ---
-source-git-commit: cc890d8ee9715cfa2ce24979d57626eb5504deb3
+source-git-commit: 2323cf448bd5e25f369efa4cad723b2c87aaa61a
 workflow-type: tm+mt
-source-wordcount: '1999'
+source-wordcount: '1825'
 ht-degree: 1%
 ---
 # 新功能範本
@@ -12,7 +12,9 @@ ht-degree: 1%
 
 | 說明 | 型別 | 日期/來源 |
 | --- | --- | --- |
-| 新增[銷售API指引](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/merchandising-services)，包含REST和GraphQL API的「開始使用」連結。 | 技術 | [2026年11月25日](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
+| 新增[Adobe Brand Visibility整合指南](https://experienceleague.adobe.com/zh-hant/docs/commerce/abv-integration/overview)，說明如何連線雲端基礎結構或內部部署目錄、[!DNL Adobe Commerce as a Cloud Service]目錄、[!DNL Adobe Commerce Optimizer]目錄或擷取至[!DNL Adobe Commerce Optimizer]的第三方目錄上的[!DNL Adobe Commerce]，以檢閱[!DNL Adobe Brand Visibility]中的目錄商機，並部署AI探索的產品目錄和產品詳細資料頁面擴充。 | 新主題 | [2026年12月1日](https://github.com/AdobeDocs/commerce.en/commit/17227300e6bae6d21fc3f16b9f7c5b51860063a2) |
+| 在AI介面上新增[產品探索](https://experienceleague.adobe.com/zh-hant/docs/commerce/information-center/insights-and-guidance/product-discovery-ai-surfaces)，其中包含讓AI系統可存取產品事實，以及將目錄內容與購物者意圖對應的指引。 | 新主題 | [2026年12月1日](https://github.com/AdobeDocs/commerce.en/commit/648228f2a530dc5fd9ea161f145381c5bd0efca4) |
+| 新增[銷售API指引](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/merchandising-services)，包含REST和GraphQL API的「開始使用」連結。 | 技術意見回饋 | [2026年11月25日](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
 | 已新增Adobe Commerce as a Cloud Service的沙箱[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 發行說明 | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/6cc38f7099ab33ba06677e804dc42034995a8935) |
 | 更新&#x200B;_Adobe Commerce as a Cloud Service指南_，通知客戶現在已布建2026年11月18日之後上線的客戶專案，以搭配可撰寫的目錄資料模型使用銷售服務。 | 技術 | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/a3c7e121397281fae0b8e9fd05697d71243eeb9d) |
 | 已新增Adobe Commerce as a Cloud Service的生產[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 發行說明 | [2026年11月20日](https://github.com/AdobeDocs/commerce.en/commit/740feb6b01d0acc7c99fcbef5d91029d1a3cb15a) |
@@ -46,6 +48,3 @@ ht-degree: 1%
 | 已新增Adobe Commerce as a Cloud Service的生產[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 重大更新 | [2026年10月8日](https://github.com/AdobeDocs/commerce.en/commit/a1aed1cc8a66473e936836aef6a2dee4085c8b3f) |
 | 新增如何根據[產品屬性](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/recommendations/filters#attributes)篩選建議的新區段。 | 意見反應 | [2026年10月7日](https://github.com/AdobeDocs/commerce.en/commit/16e5c6a7caf2e541bace72b3eb4898eabb13e24a) |
 | 更新最新[source log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)的[資料匯出記錄檔代碼參考](https://experienceleague.adobe.com/zh-hant/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)。 | 技術 | [2026年10月5日](https://github.com/AdobeDocs/commerce.en/commit/1c4e1f93d81397b7fe9e4667203448866076a475) |
-| Adobe Commerce Optimizer Connector指南<br/>已新增B2B的Adobe Commerce Optimizer Connector檔案：<br/> — 已更新[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/overview)和[設定Adobe Commerce](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/get-started/get-started)的聯結器，以交叉參考有關B2B Commerce的聯結器設定的資訊。<br/> — 已新增[B2B共用目錄投影](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection)主題，以說明Adobe B2B Commerce共用目錄如何同步至[!DNL Adobe Commerce Optimizer]。<br/> — 已新增[設定B2B Commerce的聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/get-started/get-started-b2b-shared-catalogs)，以說明擴充功能安裝和同步驗證。<br/> — 已新增主題[監控目錄檢視同步](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/catalog-view-sync-status)和[管理Adobe B2B Commerce的限制訪問金鑰](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/restricted-access-keys)。<br/>Adobe Commerce Optimizer使用手冊<br/> — 更新了[私有目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/private-catalog-view)和[限制訪問金鑰](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/restricted-access-keys)，以描述與現有手動流一起為B2B共用目錄自動配置金鑰和目錄檢視。 | 重大更新，新主題 | [2026年10月1日](https://github.com/AdobeDocs/commerce.en/commit/479c14c5f7da567510e344364b0b721ad73eba6f) |
-| 新增如何匯出[自訂產品型別](https://experienceleague.adobe.com/zh-hant/docs/commerce/saas-data-export/data-synchronization/custom-product-types)的相關資訊。 | 新主題 | [2026年9月30日](https://github.com/AdobeDocs/commerce.en/commit/2564e6acca899868795e73346d66964c59b0a56c) |
-| 已新增Adobe Commerce as a Cloud Service的沙箱[發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)。 | 重大更新 | [2026年9月29日](https://github.com/AdobeDocs/commerce.en/commit/b1524825387c1d5fe061bdadf76f27b2f614879d) |
