@@ -218,7 +218,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 登入後，您的授權伺服器會將購物者的瀏覽器重新導向至您具有`code`和`state`或具有`error`和`state`的`redirect_uri`。 在&#x200B;**您的伺服器**&#x200B;上，頁面必須：
 
 1. 將查詢字串&#x200B;**unchanged**&#x200B;轉送至MCP驗證伺服器回呼`GET https://<mcp-auth-server-host>/oauth2/callback?<original-query-string>` （含`Authorization: Bearer <ims-service-token>`）。
-1. 將瀏覽器(`302`)重新導向至其URL有&#x200B;**no** `code`或`state`的結果頁面，並根據結果顯示訊息。 檢視購物者](#shopper-messages)的[訊息。 如果購物者重新整理結果頁面，則不會再次傳送回呼。
+1. 將瀏覽器(`302`)重新導向至其URL有&#x200B;**no** `code`或`state`的結果頁面，並根據結果顯示訊息。 檢視購物者[&#128279;](#shopper-messages)的訊息。 如果購物者重新整理結果頁面，則不會再次傳送回呼。
 
 重新導向處理常式（Node.js和Express）範例：
 

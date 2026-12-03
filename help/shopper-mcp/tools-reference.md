@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # 工具參考
 
-購物者MCP伺服器提供產品探索、購物車管理、結帳和付款的工具。 可用的工具取決於您的部署。 檢視部署](overview.md#availability)的[可用性。 您連線的即時`tools/list`回應是授權的。
+購物者MCP伺服器提供產品探索、購物車管理、結帳和付款的工具。 可用的工具取決於您的部署。 檢視部署[&#128279;](overview.md#availability)的可用性。 您連線的即時`tools/list`回應是授權的。
 
 ## 產品探索 {#product-discovery}
 

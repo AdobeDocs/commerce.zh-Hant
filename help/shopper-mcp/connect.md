@@ -99,7 +99,7 @@ X-Store-View-Code: <store-view-code>
 
 1. 呼叫`tools/list`並確認預期的工具已出現。
 
-   工具集因部署、功能啟用和租使用者設定而異。 檢視部署](overview.md#availability)的[可用性。
+   工具集因部署、功能啟用和租使用者設定而異。 檢視部署[&#128279;](overview.md#availability)的可用性。
 
 1. 傳送基本`product_search`要求。
 1. 確認回應包含[!DNL Adobe Commerce Optimizer]的預期存放區檢視或目錄檢視中的產品。
