@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ## 先決條件 {#prerequisites}
 
-- 您的組織已布建[!DNL Adobe Brand Concierge]。 若要取得存取權，請聯絡您的Adobe帳戶團隊。 請參閱[[!DNL Adobe Brand Concierge] 檔案](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}。
+- 您的組織已布建[!DNL Adobe Brand Concierge]。 若要取得存取權，請聯絡您的Adobe帳戶團隊。 請參閱[[!DNL Adobe Brand Concierge] 檔案](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/home){target="_blank"}。
 - 您的Commerce部署已設定[!DNL Catalog Service]和[!DNL Live Search]，並符合其餘的[購物者MCP伺服器先決條件](/help/shopper-mcp/prerequisites.md)。
 - 您擁有您要連線之Commerce環境的環境ID和公用Commerce服務聯結器API金鑰。 Commerce管理員可提供兩者。 請參閱[識別您的環境](/help/shopper-mcp/connect.md#identify-environment)。
 
@@ -99,4 +99,4 @@ ht-degree: 0%
 
 - [[!DNL Adobe Brand Concierge]整合總覽](overview.md)
 - [購物者MCP伺服器概述](/help/shopper-mcp/overview.md)
-- [[!DNL Adobe Brand Concierge]檔案](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)
+- [[!DNL Adobe Brand Concierge]檔案](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/home)

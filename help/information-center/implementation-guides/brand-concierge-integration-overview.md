@@ -4,7 +4,7 @@ description: 瞭解[!DNL Brand Concierge]中用於產品探索和比較的[!DNL 
 role: Admin, Developer
 feature: Integration
 recommendations: noCatalog
-badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"
+badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"
 source-git-commit: f1b09a6d0b45f85684ffee744854eaab847f5bee
 workflow-type: tm+mt
 source-wordcount: '94'

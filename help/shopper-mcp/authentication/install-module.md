@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # 安裝購物者MCP驗證啟用模組
 
-僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
+僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
 
 購物者MCP驗證啟用模組新增[!DNL Adobe Commerce] OAuth 2.0伺服器，讓購物者可透過AI代理程式登入，並讓您向購物者MCP伺服器註冊商店。 這是[設定購物者驗證](../authentication.md)的第一步。
 
@@ -33,7 +33,7 @@ ht-degree: 0%
 ## 開始之前 {#before-you-begin}
 
 - 完成[必要條件](../prerequisites.md)。
-- 為您要連線的生產或沙箱環境設定Commerce服務聯結器API金鑰。 請參閱[Commerce服務聯結器](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas)。
+- 為您要連線的生產或沙箱環境設定Commerce服務聯結器API金鑰。 請參閱[Commerce服務聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/integration-services/saas)。
 
 ## 安裝模組 {#install}
 

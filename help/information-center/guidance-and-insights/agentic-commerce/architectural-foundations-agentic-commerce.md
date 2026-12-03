@@ -135,4 +135,4 @@ Adobe可讓您檢視產品在LLM中的顯示情形，透過AI增強產品資料�
 * [COMMERCE API](../../apis/commerce-apis.md)
 * [連線到Shopper MCP伺服器](/help/shopper-mcp/connect.md)
 * [[!DNL Adobe Brand Concierge]整合總覽](/help/comm-bc-integration/overview.md)
-* [Commerce Developer Agent播放清單](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) — 觀看設定和使用Commerce Developer Agent的技術影片。
+* [Commerce Developer Agent播放清單](https://experienceleague.adobe.com/zh-hant/playlists/commerce-developer-agent) — 觀看設定和使用Commerce Developer Agent的技術影片。

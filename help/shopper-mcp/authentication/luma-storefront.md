@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # 設定Luma店面的登入
 
-僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
+僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
 
 在Luma店面上，購物者登入[!DNL Adobe Commerce]頁面，因此登入使用[!DNL Adobe Commerce]客戶工作階段：
 
