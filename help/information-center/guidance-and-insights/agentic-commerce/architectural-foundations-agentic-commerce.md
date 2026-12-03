@@ -48,9 +48,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '1323'
+source-wordcount: '1330'
 ht-degree: 0%
 ---
 
@@ -133,4 +133,6 @@ Adobe可讓您檢視產品在LLM中的顯示情形，透過AI增強產品資料�
 * [原則](/help/optimizer/setup/policies.md)
 * [Adobe Commerce App Builder的AI編碼開發人員工具](/help/cloud-service/migration/coding-tools.md)
 * [COMMERCE API](../../apis/commerce-apis.md)
-* [Commerce Developer Agent播放清單](https://experienceleague.adobe.com/zh-hant/playlists/commerce-developer-agent) — 觀看設定和使用Commerce Developer Agent的技術影片。
+* [連線到Shopper MCP伺服器](/help/shopper-mcp/connect.md)
+* [[!DNL Adobe Brand Concierge]整合總覽](/help/comm-bc-integration/overview.md)
+* [Commerce Developer Agent播放清單](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) — 觀看設定和使用Commerce Developer Agent的技術影片。
