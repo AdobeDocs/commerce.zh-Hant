@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '90'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,8 @@ ht-degree: 0%
 這些指南會逐步說明橫跨多個Adobe Commerce產品和服務的一般實作歷程。 每個指南都會描述問題，並指向權威檔案以取得詳細步驟。
 
 - [建立新店面](build-new-storefront.md)
+- [購物者MCP伺服器概述](shopper-mcp-overview.md)
+- [[!DNL Brand Concierge]整合總覽](brand-concierge-integration-overview.md)
 - [[!DNL Adobe Brand Visibility]整合總覽](comm-abv-integration-overview.md)
 - [更新現有的店面](modernize-storefront.md)
 - [設定付款](configure-payments.md)

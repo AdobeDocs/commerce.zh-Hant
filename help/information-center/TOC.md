@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '134'
+source-wordcount: '140'
 ht-degree: 2%
 ---
 
@@ -49,6 +49,8 @@ ht-degree: 2%
   - [概觀](migration-adoption/overview.md)
 - 實作指南 {#implementation-guides}
   - [概觀](implementation-guides/overview.md)
+  - [購物者MCP伺服器概述](implementation-guides/shopper-mcp-overview.md)
+  - [[!DNL Brand Concierge]整合總覽](implementation-guides/brand-concierge-integration-overview.md)
   - [[!DNL Adobe Brand Visibility]整合總覽](implementation-guides/comm-abv-integration-overview.md)
   - [建立新店面](implementation-guides/build-new-storefront.md)
   - [更新現有的店面](implementation-guides/modernize-storefront.md)
