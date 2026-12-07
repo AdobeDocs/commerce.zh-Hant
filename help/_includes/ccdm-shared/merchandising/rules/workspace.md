@@ -35,7 +35,7 @@ This includes related images in help/assets/ccdm-shared/.
 在工作區中，尋找&#x200B;**條件**&#x200B;欄中的&#x200B;**預設類別**&#x200B;以識別預設類別規則。 類別特定規則顯示&#x200B;**類別**，而預設搜尋規則顯示&#x200B;**預設**。
 
 1. 若要建立規則，請按一下&#x200B;**[!UICONTROL Create rule]**&#x200B;並選取&#x200B;**[!UICONTROL Rule type & conditions]**&#x200B;下的&#x200B;**預設類別規則**。 遵循[建立和管理預設類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)。
-1. 若要更新現有的預設值，請尋找標示為&#x200B;**預設類別**&#x200B;的列，然後選取&#x200B;**更多** (...) > **編輯**。 檢閱其排名、銷售動作和詳細資訊，然後按一下[儲存並發佈]。****
+1. 若要更新現有的預設值，請尋找標示為&#x200B;**預設類別**&#x200B;的列，然後選取&#x200B;**更多** (...) > **編輯**。 檢閱其排名、銷售動作和詳細資訊，然後按一下[儲存並發佈]。**&#x200B;**
 1. 發佈後，檢查沒有特定規則的類別頁面，以驗證預設行為。 同時檢查具有自身規則的類別，確認其現有銷售保持不變。
 
 類別特定規則的優先順序高於預設類別規則。 每個類別只套用一個規則；規則不會棧疊。 如需遞補行為，請參閱[預設類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)。
