@@ -6,7 +6,7 @@ ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
+https://github.com/Adobe-Enterprise-Docs/commerce.zh-Hant/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # 銷售規則最佳實務
 
-若要最佳化轉換和收入，請實作有效的&#x200B;**搜尋規則**、強大的&#x200B;**預設搜尋規則**、**預設類別規則**&#x200B;以及目標的&#x200B;**[類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)**。 使用銷售資料、庫存、促銷活動和[智慧型排名](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)調整排名。
+若要最佳化轉換和收入，請實作有效的&#x200B;**搜尋規則**、強大的&#x200B;**預設搜尋規則**、**預設類別規則**&#x200B;以及目標的&#x200B;**[類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#rule-types)**。 使用銷售資料、庫存、促銷活動和[智慧型排名](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)調整排名。
 
-只有在符合的購物者查詢必須傳回零個產品時，才使用[搜尋隱藏規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)，而不是當產品需要不同的排名時。
+只有在符合的購物者查詢必須傳回零個產品時，才使用[搜尋隱藏規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)，而不是當產品需要不同的排名時。
 
-建立經過深思熟慮的預設值是很重要的事。 您的[預設搜尋規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-rule)會決定搜尋結果在沒有更具體的搜尋規則套用時的初始排序方式。 您的[預設類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)為沒有特定規則的類別提供排名和銷售。 請定期檢閱這兩者，以跟上購物者的需求和行銷活動。
+建立經過深思熟慮的預設值是很重要的事。 您的[預設搜尋規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/overview#default-rule)會決定搜尋結果在沒有更具體的搜尋規則套用時的初始排序方式。 您的[預設類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)為沒有特定規則的類別提供排名和銷售。 請定期檢閱這兩者，以跟上購物者的需求和行銷活動。
 
 ## 最佳化搜尋規則的提示
 
@@ -30,21 +30,21 @@ This includes related images in help/assets/ccdm-shared/.
 - 稍微優先處理利潤率較高的產品，而不會影響關聯性。
 - 標示在銷售中或屬於特別促銷的產品。
 - 使用促銷期間的日期範圍，在促銷期間或銷售期間自動設定搜尋規則。
-- 根據使用[智慧型排名](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)的個別購物者行為量身打造搜尋結果，例如「為您推薦」、「檢視次數最多」等。
-- 當選取&#x200B;**無**&#x200B;以外的智慧策略時，針對每個規則調整&#x200B;**[智慧排名提升](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**，並在發佈前於&#x200B;**測試您的規則**&#x200B;進行驗證。
+- 根據使用[智慧型排名](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)的個別購物者行為量身打造搜尋結果，例如「為您推薦」、「檢視次數最多」等。
+- 當選取&#x200B;**無**&#x200B;以外的智慧策略時，針對每個規則調整&#x200B;**[智慧排名提升](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**，並在發佈前於&#x200B;**測試您的規則**&#x200B;進行驗證。
 - 請一律使用「測試規則」面板來預覽您的智慧排名策略如何影響不同查詢的實際搜尋結果。
 
 ## 類別規則的提示
 
 - 從共用策略的&#x200B;**預設類別規則**&#x200B;開始，然後僅在類別需要不同銷售時建立類別特定規則。 特定規則會取代該類別的預設值，而不會新增至該類別。
-- 在高流量或高利潤的&#x200B;**類別頁面**&#x200B;上使用[類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)，其中已組織的訂單與搜尋一樣重要，例如，季節性系列或精選部門。
-- 將&#x200B;**智慧型排名** （例如，趨勢、檢視次數最多）與購物者瀏覽該類別的方式對齊；類別頁面不會像搜尋規則那樣使用搜尋查詢文字。 請參閱[智慧型排名](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)。 對於&#x200B;**無**&#x200B;以外的智慧型方法，請使用&#x200B;**[智慧型排名提升](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**&#x200B;和類別預覽，以調整該類別規則的行為強度。
-- 套用&#x200B;**圖釘**、**提升**&#x200B;和&#x200B;**埋藏**&#x200B;的方式與您的行銷活動計劃一致；請記住，只有當購物者對清單使用&#x200B;**預設排序**&#x200B;時，才會套用手動位置。 請參閱[手動排名](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#manual-ranking)。
+- 在高流量或高利潤的&#x200B;**類別頁面**&#x200B;上使用[類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#rule-types)，其中已組織的訂單與搜尋一樣重要，例如，季節性系列或精選部門。
+- 將&#x200B;**智慧型排名** （例如，趨勢、檢視次數最多）與購物者瀏覽該類別的方式對齊；類別頁面不會像搜尋規則那樣使用搜尋查詢文字。 請參閱[智慧型排名](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)。 對於&#x200B;**無**&#x200B;以外的智慧型方法，請使用&#x200B;**[智慧型排名提升](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**&#x200B;和類別預覽，以調整該類別規則的行為強度。
+- 套用&#x200B;**圖釘**、**提升**&#x200B;和&#x200B;**埋藏**&#x200B;的方式與您的行銷活動計劃一致；請記住，只有當購物者對清單使用&#x200B;**預設排序**&#x200B;時，才會套用手動位置。 請參閱[手動排名](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#manual-ranking)。
 - 在編輯器中預覽&#x200B;**類別**&#x200B;規則流程，並在發佈後在店面進行驗證，這與您在搜尋時「測試您的規則」面板使用的規則相同。
 
 ## 預設類別規則最佳實務 {#default-category-rule-best-practices}
 
-- 將&#x200B;**[預設類別規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)**&#x200B;用於廣泛的銷售目標，例如跨類別提升促銷產品，而不是為每個類別建立相同的規則。
+- 將&#x200B;**[預設類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)**&#x200B;用於廣泛的銷售目標，例如跨類別提升促銷產品，而不是為每個類別建立相同的規則。
 - 選擇適用於不同類別分類的排名策略。 例如，使用&#x200B;**檢視次數最多**&#x200B;作為基準，然後針對需要已組織訂單的季節性系列使用類別特定規則。
 - 在每個類別特定規則中包含所有必要的動作。 預設動作不會繼承：如果預設會提升促銷產品，但類別有其自己的規則，則除非您也在類別特定規則中設定該提升，否則不會在該處套用提升。
 - 請勿使用根類別選取範圍當作涵蓋範圍。 預設類別規則不需要類別選擇器，且不需要匯出Adobe Commerce根類別。
@@ -53,7 +53,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 ## 搜尋隱藏最佳實務和使用案例 {#search-suppression-best-practices}
 
-搜尋隱藏規則會封鎖符合其條件的查詢結果，所以店面會顯示不含產品的搜尋結果頁面。 規則編輯器不提供隱藏規則的預覽。 使用符合限制的最窄條件，然後遵循[建立和管理搜尋隱藏規則](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)。 規則啟動後，請驗證店面中相符和不相符的搜尋。 檢查店面的實際無結果簡報。
+搜尋隱藏規則會封鎖符合其條件的查詢結果，所以店面會顯示不含產品的搜尋結果頁面。 規則編輯器不提供隱藏規則的預覽。 使用符合限制的最窄條件，然後遵循[建立和管理搜尋隱藏規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)。 規則啟動後，請驗證店面中相符和不相符的搜尋。 檢查店面的實際無結果簡報。
 
 | 使用案例 | 建議的設定 | 檢查內容 |
 | --- | --- | --- |
