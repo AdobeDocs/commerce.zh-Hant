@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 4f45ba5b177dfb826c49ae3ddc41cb453c6bb93b
+source-git-commit: d5196ad9e89d07f203b04e5a376c57ba7b18ce77
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '672'
 ht-degree: 0%
 ---
 # Adobe Commerce Optimizer Connector發行說明
@@ -52,6 +52,12 @@ ht-degree: 0%
 ![已知問題](../assets/bug.svg)已知問題
 
 ## 2026版本
+
+### 1.2.2版本
+
+_2026年12月4日_
+
+![修正](../assets/fix.svg) **已改善API要求的URL驗證。** 此修正可減少認證向非預期目的地公開的風險。<!--MDEE-1495-->
 
 ### 1.2.1版
 

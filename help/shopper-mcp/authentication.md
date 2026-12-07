@@ -4,9 +4,9 @@ description: 讓購物者從AI代理程式登入其[!DNL Adobe Commerce]帳戶�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
+source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
 workflow-type: tm+mt
-source-wordcount: '1527'
+source-wordcount: '1581'
 ht-degree: 3%
 ---
 
@@ -46,10 +46,12 @@ ht-degree: 3%
 | 資源 | 授予的存取權 | 資源ID |
 | --- | --- | --- |
 | **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL OAuth 2.0 Clients]**&#x200B;頁面 | `AdobeCommerce_Oauth2Server::clients` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]**&#x200B;頁面和&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]**&#x200B;頁面和&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
 
-若要開啟設定頁面，角色也需要&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**。 在您變更角色後，其使用者必須登出並重新登入。
+**[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**&#x200B;和&#x200B;**[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]**&#x200B;資源會在Commerce設定頁面上顯示「購物者MCP」和「OAuth2」區段，但不會授與頁面本身的存取權。 若要開啟設定頁面(**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**)，角色也需要相同名稱的核心資源。 角色資源樹狀結構中的Select 。
+
+角色變更會在使用者下次登入時生效。 變更角色後，請具有該角色的使用者登出並重新登入。
 
 這些頁面位於不同的功能表中，具體取決於管理員UI：
 
@@ -146,7 +148,7 @@ OAuth 2.0使用者端會識別要求購物者存取權的應用程式。
 
 僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
 
-您可以在&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;中設定授權伺服器的簽發者。 如果將此欄位保留為空白，伺服器會使用存放區檢視的安全基底URL。
+您可以在&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;中設定授權伺服器的簽發者。 如果將此欄位保留為空白，伺服器會使用存放區檢視的安全基底URL。
 
 如果[!DNL Fastly]在相同網域上同時提供您的[!DNL Edge Delivery Services]店面和[!DNL Adobe Commerce]，請設定Fastly將下列路徑的請求路由到[!DNL Adobe Commerce]：
 
