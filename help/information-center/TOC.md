@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 312036f70c4caea47bcdaf89339a2ee3998aa6d3
+source-git-commit: 4843469482596c95806bc1d7da74183c2935967a
 workflow-type: tm+mt
-source-wordcount: '142'
+source-wordcount: '148'
 ht-degree: 2%
 ---
 
@@ -61,3 +61,4 @@ ht-degree: 2%
   - [啟用Adobe Commerce Optimizer](implementation-guides/enable-aco.md)
   - [布建沙箱環境](implementation-guides/provision-sandbox.md)
   - [整合Adobe Experience Platform](implementation-guides/integrate-aep.md)
+  - [使用進階安全性停止不想要的流量](implementation-guides/advanced-security-overview.md)
