@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 0361b1e5a37dc34cedd49d78c3efe196d6b0d3ca
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '600'
 ht-degree: 0%
 ---
 # Adobe Commerce產品解決方案
@@ -41,11 +41,11 @@ Adobe提供數種解決方案來滿足電子商務業務的需求。 有關[Expe
 
 ## 徽章
 
-徽章可協助您快速識別在傳統網站導覽或網際網路搜尋中尋找的Commerce檔案，是否與您使用的Commerce產品解決方案有關。 當內容僅套用至一個解決方案時，這一點尤其重要。
+徽章可協助您快速識別Commerce檔案與特定產品解決方案的相關性。 當內容僅套用至一個解決方案時，此徽章系統特別實用。
 
 如果顯示徽章，表示內容僅套用至指定的解決方案。 如果未顯示徽章，則表示內容適用於所有Adobe Commerce解決方案。
 
-例如，如果您使用Adobe Commerce as a Cloud Service，您應該忽略關於[安裝](../product-recommendations/install-configure.md#install-product-recommendations) Product Recommendations擴充功能和[設定](../product-recommendations/install-configure.md#configure-product-recommendations) Commerce Services聯結器的內容。 當您建立執行個體時，Adobe會自動完成這些步驟。
+例如，如果您使用Adobe Commerce as a Cloud Service，您應該忽略關於[安裝](../product-recommendations/install-configure.md#install-product-recommendations) Product Recommendations擴充功能和[設定](../product-recommendations/install-configure.md#configure-product-recommendations) Commerce Services Connector的內容。 當您建立執行個體時，Adobe會自動完成這些步驟。
 
 ### 定義
 
@@ -59,7 +59,7 @@ Adobe提供數種解決方案來滿足電子商務業務的需求。 有關[Expe
 
 #### 僅[!BADGE SaaS]{type=Positive tooltip="僅適用於Adobe Commerce as a Cloud Service和Adobe Commerce Optimizer專案（Adobe管理的SaaS基礎結構）。"}
 
-此徽章僅識別[Adobe Commerce as a Cloud Service](../cloud-service/overview.md)和[Adobe Commerce Optimizer](../optimizer/overview.md)專案的檔案。 這些專案在雲端原生、完全受管理的軟體即服務(SaaS)解決方案上進行控管，其中Adobe負責大部分的營運層面，例如持續更新、安全性監控和擴充能力，因此客戶可以聚焦於商業而非基礎架構。
+此徽章僅識別[Adobe Commerce as a Cloud Service](../cloud-service/overview.md)和[Adobe Commerce Optimizer](../optimizer/overview.md)專案的檔案。 這些專案會在完全受管理的SaaS平台上執行，Adobe會處理更新、安全性和擴充性，讓客戶可以專注於其業務。
 
 #### 僅[!BADGE 個PaaS]{type=Informative tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
 
@@ -67,17 +67,21 @@ Adobe提供數種解決方案來滿足電子商務業務的需求。 有關[Expe
 
 >[!NOTE]
 >
->除非另有說明，否則這也包括根據Magento Open Source程式碼庫自行託管的專案。
+>除非另有說明，否則此定義也包含根據Magento Open Source程式碼庫自行託管的專案。
+
+#### [!BADGE 藍圖]{type=Neutral tooltip="即將推出"}
+
+此徽章會識別計畫於未來發行的功能檔案。 這些功能目前處於開發或規劃階段，尚未開放一般使用。 藍圖徽章可協助客戶瞭解即將推出的功能，並據此規劃未來的實施。
 
 ### 規則
 
 請使用下列規則來瞭解適用於各個Adobe Commerce解決方案的內容：
 
-- **頁面層級徽章**：顯示在頁面頂端（頁面標題上方）。 指出頁面上的&#x200B;_所有_&#x200B;內容僅套用至指定的解決方案。
+- **頁面層級徽章**：這些徽章會顯示在頁面頂端（在頁面標題上方）。 它們表示頁面上的&#x200B;_所有_&#x200B;內容僅適用於指定的解決方案。
 
-- **區段層級徽章**：顯示在頁面上所有其他標題的正下方（頁面標題除外）。 表示該區段中的內容僅適用於指定的解決方案。
+- **區段層級徽章**：這些徽章會立即顯示在頁面上所有其他標題下方（頁面標題除外）。 註解會指出該區段中的內容僅適用於指定的解決方案。
 
-- **內嵌徽章**：顯示在所有非標題頁面元素內，例如表格、段落和清單。 表示該元素中的內容僅套用至指定的解決方案。
+- **內嵌徽章**：這些徽章會顯示在所有非標題頁面元素中，例如表格、段落和清單。 其會指出該元素中的內容僅適用於指定的解決方案。
 
 >[!NOTE]
 >

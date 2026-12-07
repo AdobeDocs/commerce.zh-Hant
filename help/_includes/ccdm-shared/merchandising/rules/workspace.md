@@ -1,7 +1,7 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '1154'
+source-wordcount: '1388'
 ht-degree: 0%
 ---
 <!--
@@ -16,7 +16,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 # 銷售規則Workspace
 
-*銷售規則*&#x200B;工作區會列出目前選擇的規則及其狀態，並提供您建立和管理規則所需工具的存取權。 您可以將規則範圍設定為所有[目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/catalog-view) （全域）或單一目錄檢視。 請參閱[選取目錄檢視](#select-catalog-view)，瞭解如何依目錄檢視進行篩選，以及依每個目錄檢視建立規則。 您可以從工作區中執行下列作業：
+*銷售規則*&#x200B;工作區會列出目前選擇的規則及其狀態，並提供您建立和管理規則所需工具的存取權。 您可以將規則範圍設定為所有[目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/catalog-view) （全域）或單一目錄檢視。 請參閱[Select目錄檢視](#select-catalog-view)，瞭解如何依目錄檢視進行篩選，以及依每個目錄檢視建立規則。 您可以從工作區中執行下列作業：
 
 - 搜尋規則
 - 檢視規則詳細資料
@@ -27,6 +27,18 @@ This includes related images in help/assets/ccdm-shared/.
 工作區也包含&#x200B;**[搜尋隱藏規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**。 使用相同的規則管理控制項來編輯、排程、啟用或停用這些規則。 若要設定查詢條件和發佈變更，請參閱[建立和管理搜尋隱藏規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)。 搜尋隱藏規則不會顯示預覽。
 
 ![銷售規則Workspace](/help/assets/ccdm-shared/rules/rules-workspace.png)
+
+## 管理預設類別規則 {#default-category-rule}
+
+**預設類別規則**&#x200B;是獨立於&#x200B;**類別規則**&#x200B;和&#x200B;**預設搜尋規則**&#x200B;的規則型別。 它提供沒有特定類別規則之所有類別的排名和銷售邏輯。 您可以定義單一預設類別規則；您不需要選取類別或Adobe Commerce根類別。
+
+在工作區中，尋找&#x200B;**條件**&#x200B;欄中的&#x200B;**預設類別**&#x200B;以識別預設類別規則。 類別特定規則顯示&#x200B;**類別**，而預設搜尋規則顯示&#x200B;**預設**。
+
+1. 若要建立規則，請按一下&#x200B;**[!UICONTROL Create rule]**&#x200B;並選取&#x200B;**[!UICONTROL Rule type & conditions]**&#x200B;下的&#x200B;**預設類別規則**。 遵循[建立和管理預設類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)。
+1. 若要更新現有的預設值，請尋找標示為&#x200B;**預設類別**&#x200B;的列，然後選取&#x200B;**更多** (...) > **編輯**。 檢閱其排名、銷售動作和詳細資訊，然後按一下[儲存並發佈]。**&#x200B;**
+1. 發佈後，檢查沒有特定規則的類別頁面，以驗證預設行為。 同時檢查具有自身規則的類別，確認其現有銷售保持不變。
+
+類別特定規則的優先順序高於預設類別規則。 每個類別只套用一個規則；規則不會棧疊。 如需遞補行為，請參閱[預設類別規則](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)。
 
 ## 顯示/隱藏欄
 
@@ -76,6 +88,7 @@ This includes related images in help/assets/ccdm-shared/.
 | 欄 | 說明 |
 |--- |--- |
 | 名稱 | 規則的名稱。 |
+| 條件 | 識別規則型別： **預設類別**、**類別**、**搜尋**、**預設** （預設搜尋規則）或&#x200B;**隱藏** （搜尋隱藏規則）。 |
 | 上次更新時間 | 上次更新規則的日期。 |
 | 開始日期 | 排程規則的開始日期。 |
 | 結束日期 | 排程規則的結束日期。 |
@@ -86,7 +99,7 @@ This includes related images in help/assets/ccdm-shared/.
 | 控制 | 說明 |
 |--- |--- |
 | 新增規則 | 開啟[規則編輯器](add.md)。 |
-| 目錄檢視 | 將表格篩選為適用於所選目錄檢視的規則。 也可在您[建立規則](add.md)時設定範圍。 選項： *所有檢視*&#x200B;或特定的[目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/catalog-view)。 檢視[選取目錄檢視](#select-catalog-view)。 |
+| 目錄檢視 | 將表格篩選為適用於所選目錄檢視的規則。 也可在您[建立規則](add.md)時設定範圍。 選項： *所有檢視*&#x200B;或特定的[目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/catalog-view)。 檢視[Select目錄檢視](#select-catalog-view)。 |
 | 狀態 | 依狀態篩選規則清單。 選項：全部、作用中、非作用中、已排程 |
 | ![資料行選擇器](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | 指定網格中可見的欄。 選項：上次更新、開始日期、結束日期、狀態 |
 | 搜尋 | 依完整名稱或部份相符專案搜尋規則。 |
@@ -104,7 +117,7 @@ This includes related images in help/assets/ccdm-shared/.
 | 上次更新時間 | 上次更新規則的日期和時間。 |
 | 已啟用 | 變更規則狀態的控制項。 選項：啟用/停用 |
 
-## 選取目錄檢視
+## Select目錄檢視
 
 「銷售規則」頁面上的&#x200B;**[!UICONTROL Catalog view]**&#x200B;選取器會做兩件事：
 
