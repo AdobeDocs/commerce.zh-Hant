@@ -3,9 +3,9 @@ title: 協力廠商Commerce整合的運作方式
 description: 瞭解協力廠商商務目錄如何透過[!DNL Adobe Commerce Optimizer]從內嵌到同步處理回連線至[!DNL Adobe Brand Visibility]。
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # 協力廠商商務整合的運作方式
@@ -15,6 +15,21 @@ ht-degree: 1%
 >[!NOTE]
 >
 >此功能同時適用於[!DNL Adobe Commerce Optimizer]和Headless [!DNL Adobe Commerce Optimizer]。 本指南使用[!DNL Adobe Commerce Optimizer]來參照兩者。
+
+## 資料如何流動 {#data-flow}
+
+下圖顯示如何透過[!DNL Adobe Commerce Optimizer]將協力廠商商務目錄傳送至[!DNL Adobe Brand Visibility]。
+
+![協力廠商整合概述](../../assets/abv-integration-overview.png)
+
+| 方向 | 移動內容 |
+| --- | --- |
+| **外部目錄至[!DNL Adobe Brand Visibility]** | 您連線的目錄提供產品和URL資料，[!DNL Adobe Brand Visibility]會使用這些資料來產生商機和建議。 |
+| **[!DNL Adobe Brand Visibility]至目錄和店面** | 已核准的目錄擴充是按照[支援的目錄來源](../../overview.md#supported-catalog-sources)中的說明寫入。 核准的PDP擴充功能會透過Edge中的最佳化，傳遞至店面的AI代理。 |
+
+以下影片示範如何使用Adobe Brand Visibility Commerce Cloud店面將Salesforce與Adobe Commerce Optimizer整合。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509183)
 
 ## 優點 {#benefits}
 

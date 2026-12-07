@@ -3,9 +3,9 @@ title: 將Commerce目錄與[!DNL Adobe Brand Visibility]整合
 description: 瞭解將Adobe Commerce、Adobe Commerce Optimizer或協力廠商商務目錄連線至[!DNL Adobe Brand Visibility]如何協助AI助理尋找、瞭解及建議您的產品。
 role: Admin, User, Leader, Developer
 recommendations: noCatalog
-source-git-commit: 804a514d75227867c7f7b25fda62e8b67a35e732
+source-git-commit: 4f9e1817ded5ba83f55510996f1c05cfe5d2f3bd
 workflow-type: tm+mt
-source-wordcount: '536'
+source-wordcount: '482'
 ht-degree: 1%
 ---
 # 將商務目錄與[!DNL Adobe Brand Visibility]整合
@@ -22,7 +22,10 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->本指南涵蓋整合的Commerce方面。 如需[!DNL Adobe Brand Visibility]的一般資訊，請參閱[[!DNL Adobe Brand Visibility] 檔案](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/home)。
+>本指南涵蓋整合的Commerce方面。 如需[!DNL Adobe Brand Visibility]的一般資訊，請參閱[[!DNL Adobe Brand Visibility] 檔案](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)。
+
+
+![整合總覽](./assets/data-flow-overview.png)
 
 ## 本指南的適用對象 {#who-this-is-for}
 
@@ -38,7 +41,7 @@ ht-degree: 1%
 | --- | --- | --- |
 | 哪些變更 | 產品名稱和說明 | 具有結構化產品資料的產品頁面的AI面臨版本 |
 | 誰看到它 | 每個使用您目錄之頻道上的所有人 | 僅限AI代理程式。 購物者看不到您的頁面有任何變更。 |
-| 傳遞方式 | 寫入您的目錄（請參閱下表） | 在Edge[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/resources/optimize-at-edge/overview)在內容傳遞網路(CDN)邊緣最佳化 |
+| 傳遞方式 | 寫入您的目錄（請參閱下表） | 在Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)在內容傳遞網路(CDN)邊緣[最佳化 |
 
 ## 支援的目錄來源 {#supported-sources}
 
@@ -49,15 +52,6 @@ ht-degree: 1%
 | 雲端基礎結構或內部部署上的[!DNL Adobe Commerce]，或[!DNL Adobe Commerce as a Cloud Service] | 套用至[!DNL Adobe Commerce]目錄中的產品欄位。 管理員使用者可以覆寫擴充的值。 | [連線 [!DNL Adobe Commerce] 目錄](connect-to-abv/cloud-on-prem.md) |
 | [!DNL Adobe Commerce Optimizer] （包括Headless） | 以名為[!DNL Adobe Brand Visibility]的目錄圖層儲存在[!DNL Adobe Commerce Optimizer]中。 基礎目錄保持不變。 | [連線 [!DNL Adobe Commerce Optimizer] 目錄](connect-to-abv/optimizer.md) |
 | 第三方商務平台，例如[!DNL Salesforce B2C Commerce]或[!DNL SAP Commerce] | 以圖層形式儲存在[!DNL Adobe Commerce Optimizer]中。 您的同步回覆整合會擷取值，並將它們寫入您的平台。 | [協力廠商整合的運作方式](connect-to-abv/third-party/overview.md) |
-
-## 資料如何流動 {#data-flow}
-
-![整合總覽](./assets/abv-integration-overview.png)
-
-| 方向 | 移動內容 |
-| --- | --- |
-| **外部目錄至[!DNL Adobe Brand Visibility]** | 您連線的目錄提供產品和URL資料，[!DNL Adobe Brand Visibility]會使用這些資料來產生商機和建議。 |
-| **[!DNL Adobe Brand Visibility]至目錄和店面** | 已核准的目錄擴充是按照[支援的目錄來源](#supported-sources)中的說明寫入。 核准的PDP擴充功能會透過Edge中的最佳化，傳遞至店面的AI代理。 |
 
 ## 開始使用 {#get-started}
 
