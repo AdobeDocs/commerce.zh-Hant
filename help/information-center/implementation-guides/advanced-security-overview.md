@@ -4,7 +4,7 @@ description: 瞭解雲端基礎結構上Adobe Commerce的進階安全性、其�
 role: Leader, Admin
 feature: Cloud, Security
 recommendations: noCatalog
-badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案上的Adobe Commerce （Adobe管理的PaaS基礎結構）。"
+badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案上的Adobe Commerce （Adobe管理的PaaS基礎結構）。"
 product_v2:
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 Adobe Commerce Advanced Security是選用的附加元件，可協助保護雲端基礎結構店面上的Adobe Commerce不受自動化高流量的影響。 此流量可能會干擾銷售、拖慢網站速度，並讓客戶及其資料處於風險中。 進階安全性在流量到達商店之前，在網路邊緣新增三種保護功能：機器人管理、進階速率限制，以及第7層（應用程式層） DDoS保護。 進階安全性由Fastly提供技術支援，該內容傳遞網路(CDN)已在雲端店面為您的Commerce提供服務。
 
-本頁說明在業務層級中，進階安全性有何作用、其功用何在，以及您需要做哪些事來充分運用此安全性。 如需技術詳細資訊，請參閱[Adobe Commerce進階安全性](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security)指南。
+本頁說明在業務層級中，進階安全性有何作用、其功用何在，以及您需要做哪些事來充分運用此安全性。 如需技術詳細資訊，請參閱[Adobe Commerce進階安全性](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/cdn/advanced-security)指南。
 
 >[!BEGINSHADEBOX]
 
@@ -75,11 +75,11 @@ Adobe Commerce Advanced Security是選用的附加元件，可協助保護雲端
 
 >[!NOTE]
 >
->**目前的設定運作方式以及規劃專案。** 目前，您透過[Adobe Commerce支援票證](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)要求設定變更，而支援團隊會實作這些變更。 在2027年初，Adobe計畫為Adobe Commerce發行Fastly模組中的自助服務介面，以便您管理自己的機器人規則。
+>**目前的設定運作方式以及規劃專案。** 目前，您透過[Adobe Commerce支援票證](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)要求設定變更，而支援團隊會實作這些變更。 在2027年初，Adobe計畫為Adobe Commerce發行Fastly模組中的自助服務介面，以便您管理自己的機器人規則。
 
 ## 使用進階安全性
 
-1. **評估您的需求。** 在New Relic中使用[Adobe Commerce流量深入分析](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)應用程式來檢閱您的流量和機器人模式，並與您的Adobe帳戶團隊討論進階安全性是否適用。
+1. **評估您的需求。** 在New Relic中使用[Adobe Commerce流量深入分析](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)應用程式來檢閱您的流量和機器人模式，並與您的Adobe帳戶團隊討論進階安全性是否適用。
 
 1. **購買。** 請聯絡您的Adobe客戶團隊或Adobe銷售代表。
 
@@ -87,7 +87,7 @@ Adobe Commerce Advanced Security是選用的附加元件，可協助保護雲端
 
 1. **要求您使用案例的組態。** 提交支援票證，說明您看到的內容以及要保護的內容：受影響的頁面或API、活動型別，以及您想要如何處理。 支援會與您一起設定規則。
 
-1. **監視和調整。** 安全性事件會出現在轉送至您[New Relic帳戶](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)的CDN記錄檔中。 請定期檢閱這些規則，並在需要調整規則時提交票證。 自助服務介面可用後，您就可以自行進行這些變更。
+1. **監視和調整。** 安全性事件會出現在轉送至您[New Relic帳戶](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)的CDN記錄檔中。 請定期檢閱這些規則，並在需要調整規則時提交票證。 自助服務介面可用後，您就可以自行進行這些變更。
 
 >[!TIP]
 >
@@ -125,7 +125,7 @@ Adobe Commerce Advanced Security是選用的附加元件，可協助保護雲端
 
 >[!NOTE]
 >
->沒有單一的安全產品能阻止所有威脅。 進階安全性可降低自動化與高流量流量對店面的影響。 它無法取代完整的安全性程式。 如需Adobe和客戶各自負責的完整概觀，請參閱[共同責任模式](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)。
+>沒有單一的安全產品能阻止所有威脅。 進階安全性可降低自動化與高流量流量對店面的影響。 它無法取代完整的安全性程式。 如需Adobe和客戶各自負責的完整概觀，請參閱[共同責任模式](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/security-and-compliance/shared-responsibility)。
 
 ## 機器人流量和調整選項的範例
 
@@ -174,16 +174,16 @@ Adobe Commerce Advanced Security是選用的附加元件，可協助保護雲端
 
 ### 進階安全性
 
-- [Adobe Commerce進階安全性](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
-- [要求進階安全性](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
-- [Adobe Commerce流量深入分析](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
+- [Adobe Commerce進階安全性](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
+- [要求進階安全性](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
+- [Adobe Commerce流量深入分析](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
 
 ### 相關安全性指引
 
-- [網頁應用程式防火牆(WAF)服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
-- [第3層和第4層DDoS保護](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
-- [共用職責模型](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)
+- [網頁應用程式防火牆(WAF)服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
+- [第3層和第4層DDoS保護](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
+- [共用職責模型](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/security-and-compliance/shared-responsibility)
 
 ### 支援
 
-- [提交Adobe Commerce支援票證](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
+- [提交Adobe Commerce支援票證](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
