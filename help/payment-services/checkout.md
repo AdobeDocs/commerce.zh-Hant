@@ -6,6 +6,12 @@ exl-id: 47df165f-2145-4e0e-b272-54b8e768cf19
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,15 +28,17 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
 # 在[!DNL Payment Services]中籤出
 
 您可以設定Adobe Commerce [!DNL Payment Services]的結帳，以最符合購物者的需要。 [訂單自動作廢](#order-auto-voided-if-error)和[信用卡存放](#credit-card-vaulting)等功能，確保您的購物者擁有順暢的使用者體驗。
+
+如果您的商店使用Hyva Checkout，請參閱針對Hyva Checkout](hyva-checkout.md)安裝[1}以取得相容性模組需求和設定。 [!DNL Payment Services] 
 
 ## 訂單在錯誤時自動失效
 
@@ -40,7 +48,7 @@ ht-degree: 0%
 
 ![簽出](assets/user-checkout-error.png "時發生錯誤"){width="600" zoomable="yes"}
 
-針對特定[訂單](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)，管理員中也會顯示有關已取消訂單的註解。
+針對特定[訂單](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)，管理員中也會顯示有關已取消訂單的註解。
 
 ![已取消訂單的訂單註解](assets/admin-checkout-error.png "已取消訂單的訂單註解"){width="600" zoomable="yes"}
 

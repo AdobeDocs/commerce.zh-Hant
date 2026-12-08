@@ -8,6 +8,12 @@ feature: Payments, Checkout, Integration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,14 +31,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '633'
+source-wordcount: '650'
 ht-degree: 0%
 ---
 # 上線[!DNL Payment Services]流程
 
-若要開始使用[!DNL Payment Services]，您必須完成一些入門步驟。 如需準確指引，請選取下方的Adobe Commerce選項，使其最符合您組織的例項和版本。
+若要開始使用[!DNL Payment Services]，您必須完成一些入門步驟。 如需指引，請選取下方最符合您組織執行個體和版本的Adobe Commerce選項。
 
 此流程圖顯示在所有版本中上線[!DNL Payment Services]的一般程式：
 
@@ -40,7 +46,11 @@ ht-degree: 0%
 
 請參閱下文，瞭解如何使用[!DNL Payment Services]將您特定的Adobe Commerce版本加入。
 
-## 協助我尋找我的執行個體和版本
+## Hyva實施
+
+如果您的商店使用Hyva，請在安裝相容性模組之前完成[!DNL Payment Services]安裝、上線和設定。 如需需求和安裝指示，請參閱[Hyva主題](hyva-themes.md)和[Hyva簽出](hyva-checkout.md)。
+
+## 識別您的執行個體和版本
 
 ### Adobe Commerce或Magento Open Source | v2.4.7+
 
@@ -50,7 +60,7 @@ ht-degree: 0%
 
 >[!TAB 沙箱]
 
-此流程圖顯示使用Adobe Commerce或Magento Open Source （高於v2.4.7）的入門沙箱程式，其中[!DNL Payment Services]現成可使用Adobe Commerce。
+此流程圖顯示使用比v2.4.7更新的Adobe Commerce或Magento Open Source的上線沙箱程式，其中[!DNL Payment Services]包含在Adobe Commerce中。
 
 ![上線流程](assets/flow-sandbox-configuration-onboarding-2.4.7.png){width="700" zoomable="yes"}
 
@@ -60,7 +70,7 @@ ht-degree: 0%
 1. [設定沙箱服務](sandbox.md#sandbox-onboarding)
 1. 在[沙箱](sandbox.md#test-in-sandbox-environment)環境中測試付款。
 
-[![深入瞭解](assets/learn-more-button.svg)](https://helpx.adobe.com/tw/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
+[![深入瞭解](assets/learn-more-button.svg)](https://helpx.adobe.com/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
 
 >[!TAB 生產]
 
@@ -70,10 +80,10 @@ ht-degree: 0%
 
 **版本v2.4.7+第2部分：生產**&#x200B;的上線步驟
 
-1. [將 [!DNL Payment Services] 設定為您的付款方式](production.md#set-payment-services-as-payment-method) （在沙箱模式下），以開始處理測試付款。
+1. 若要開始處理測試付款，請在沙箱模式中[將 [!DNL Payment Services] 設定為您的付款方式](production.md#set-payment-services-as-payment-method)。
 1. [要求付款權益](production.md#request-payments-entitlement-from-adobe)以啟用即時上線。
 1. [完成商家入門](production.md#complete-merchant-onboarding)以啟用您Commerce網站的即時付款。
-1. [取得您的 [!DNL Payment Services] 商家識別碼](production.md#configure-pricing-tier)並交給銷售人員以設定正確的定價層級。
+1. [取得您的 [!DNL Payment Services] 商家識別碼](production.md#configure-pricing-tier)並提供給銷售人員，以設定正確的定價層級。
 1. [啟用即時模式](production.md#enable-live-payments)中的 [!DNL Payment Services] 以開始處理即時付款。
 1. 在[沙箱](sandbox.md#test-in-sandbox-environment)和[生產](production.md#test-in-production)環境中測試付款。
 
@@ -83,7 +93,7 @@ ht-degree: 0%
 
 ### Adobe Commerce或Magento Open Source |僅限v2.4.0-2.4.6 [!BADGE PaaS]{type=Informative tooltip="僅適用於雲端專案上的Adobe Commerce （Adobe管理的PaaS基礎結構）。"}
 
-這些流程圖表顯示使用Adobe Commerce或Magento Open Source版本2.4.0到2.4.6上線[!DNL Payment Services]的一般程式。 需要下載並安裝[!DNL Payment Services]才能開始上線。
+這些流程圖表顯示使用Adobe Commerce或Magento Open Source版本2.4.0到2.4.6上線[!DNL Payment Services]的一般程式。 若要開始上線，請下載並安裝[!DNL Payment Services]。
 
 >[!BEGINTABS]
 
@@ -101,7 +111,7 @@ ht-degree: 0%
 1. [設定沙箱服務](sandbox.md#sandbox-onboarding)
 1. 在[沙箱](sandbox.md#test-in-sandbox-environment)環境中測試付款。
 
-[![深入瞭解](assets/learn-more-button.svg)](https://helpx.adobe.com/tw/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
+[![深入瞭解](assets/learn-more-button.svg)](https://helpx.adobe.com/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
 
 >[!TAB 生產]
 
@@ -111,10 +121,10 @@ ht-degree: 0%
 
 **版本v2.4.0-2.4.6入門步驟第2部分：生產**
 
-1. [將 [!DNL Payment Services] 設定為您的付款方式](production.md#set-payment-services-as-payment-method) （在沙箱模式下），以開始處理測試付款。
+1. 若要開始處理測試付款，請在沙箱模式中[將 [!DNL Payment Services] 設定為您的付款方式](production.md#set-payment-services-as-payment-method)。
 1. [要求付款權益](production.md#request-payments-entitlement-from-adobe)以啟用即時上線。
 1. [完成商家入門](production.md#complete-merchant-onboarding)以啟用您Commerce網站的即時付款。
-1. [取得您的 [!DNL Payment Services] 商家識別碼](production.md#configure-pricing-tier)並交給銷售人員以設定正確的定價層級。
+1. [取得您的 [!DNL Payment Services] 商家識別碼](production.md#configure-pricing-tier)並提供給銷售人員，以設定正確的定價層級。
 1. [啟用即時模式](production.md#enable-live-payments)中的 [!DNL Payment Services] 以開始處理即時付款。
 1. 在[沙箱](sandbox.md#test-in-sandbox-environment)和[生產](production.md#test-in-production)環境中測試付款。
 
@@ -128,8 +138,8 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
-> * [疑難排解 [!DNL Payment Services] 安裝](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-26826)
-> * [未驗證PayPal沙箱帳戶](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-26836)
-> * [延遲 [!DNL Payment Services] 報告資料](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-26837)
-> * 在沙箱環境中處理付款時，[測試信用卡無法透過PayPal](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-26825)
-> * [停用 [!DNL Payment Services] 擴充功能](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)
+> * [疑難排解 [!DNL Payment Services] 安裝](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26826)
+> * [未驗證PayPal沙箱帳戶](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26836)
+> * [延遲 [!DNL Payment Services] 報告資料](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26837)
+> * 在沙箱環境中處理付款時，[測試信用卡無法透過PayPal](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825)
+> * [停用 [!DNL Payment Services] 擴充功能](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)

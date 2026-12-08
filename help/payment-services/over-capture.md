@@ -4,7 +4,16 @@ description: 瞭解過度擷取支付服務擴充功能的需求和設定。
 role: Admin, User
 level: Intermediate
 feature: Payments, Paas
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 0%
@@ -17,7 +26,7 @@ PayPal會決定每個商家帳戶的過度擷取限制。 在[!DNL Payment Servi
 
 >[!NOTE]
 >
->本主題說明[!DNL Payment Services]擴充功能中的過度擷取。 若為[!DNL Adobe Commerce as a Cloud Service]，請參閱[自訂擷取金額](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts)，以取得個別的可用性與啟用需求。
+>本主題說明[!DNL Payment Services]擴充功能中的過度擷取。 若為[!DNL Adobe Commerce as a Cloud Service]，請參閱[自訂擷取金額](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts)，以取得個別的可用性與啟用需求。
 
 ## 先決條件
 
@@ -33,22 +42,22 @@ PayPal會決定每個商家帳戶的過度擷取限制。 在[!DNL Payment Servi
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 使用商店範圍選擇器選取要設定的網站。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL General Configuration]_&#x200B;區段。
+1. 使用商店範圍選擇器Select要設定的網站。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL General Configuration]_&#x200B;區段。
 1. 將&#x200B;**[!UICONTROL Over Capture Enabled]**&#x200B;設為`Yes`。
 1. 按一下&#x200B;**[!UICONTROL Save Config]**&#x200B;以儲存變更。
 1. 導覽至&#x200B;**[!UICONTROL System]** > **[!UICONTROL Cache Management]**，然後按一下&#x200B;**[!UICONTROL Flush Cache]**&#x200B;以重新整理所有無效的快取。
 
 ## 擷取授權付款
 
-在管理員開立發票期間會發生過度擷取。 要求的擷取金額必須在PayPal針對您的商家帳戶核准的限制內。 請參閱[針對標準開立發票工作流程建立發票](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice)。
+在管理員開立發票期間會發生過度擷取。 要求的擷取金額必須在PayPal針對您的商家帳戶核准的限制內。 請參閱[針對標準開立發票工作流程建立發票](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice)。
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Orders]**。
 1. 開啟尚未擷取的授權付款訂單。
 1. 按一下&#x200B;**[!UICONTROL Invoice]**。
 1. 在自訂擷取數量欄位中，輸入要擷取的總量。 例如，如果授權金額是USD 100，而同意的最終費用是USD 110，請輸入`110`，而不是`10`。 要求的金額必須在您的PayPal核准限制內。
-1. 選取透過付款提供者要求付款的商業發票線上擷取。
+1. Select線上擷取商業發票，以透過付款提供者要求付款。
 1. 檢閱發票並按一下&#x200B;**[!UICONTROL Submit Invoice]**。
 
 ### 使用發票API擷取

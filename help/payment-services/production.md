@@ -6,6 +6,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,7 +32,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
@@ -48,10 +54,10 @@ ht-degree: 0%
 
    如果您尚未將[!DNL Payment Services]設定為您一或多個網站的付款方式，便會顯示此選項。
 
-   您被導向到[首頁]檢視中的設定區域，相關選項已展開(**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_)，您可以在此啟用[!DNL Payment Services]選項做為您的[付款方式](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}。
+   您被導向到[首頁]檢視中的設定區域，相關選項已展開(**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_)，您可以在此啟用[!DNL Payment Services]選項做為您的[付款方式](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}。
 
-1. 在&#x200B;_[!UICONTROL General Configuration]_&#x200B;中，將&#x200B;**[!UICONTROL Enable]**&#x200B;設為`Yes`。
-1. 將&#x200B;_[!UICONTROL Credit Card Fields]_&#x200B;和_[!UICONTROL PayPal payment buttons]_&#x200B;的&#x200B;**[!UICONTROL Payment Action]**&#x200B;設定為下列其中一項：
+1. 在&#x200B;_[!UICONTROL General Configuration]_中，將&#x200B;**[!UICONTROL Enable]**設為`Yes`。
+1. 將&#x200B;_[!UICONTROL Credit Card Fields]_和_[!UICONTROL PayPal payment buttons]_&#x200B;的&#x200B;**[!UICONTROL Payment Action]**&#x200B;設定為下列其中一項：
 
    | 設定 | 說明 |
    |---|---|
@@ -66,7 +72,7 @@ ht-degree: 0%
 
 1. 按一下&#x200B;**[!UICONTROL Save]**。
 1. 按一下&#x200B;**[!UICONTROL Go to Payment Services]**&#x200B;以導向回[!DNL Payment Services]首頁。
-1. [清除您的快取](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/tools/cache-management)。
+1. [清除您的快取](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management)。
 
    應在每次設定變更後進行清除。
 
@@ -83,7 +89,7 @@ ht-degree: 0%
 
    如果您尚未完成[!DNL Payment Services]的即時上線，便會顯示此選項。
 
-1. 在&#x200B;_選取您所在的國家_&#x200B;強制回應視窗中，選取您正在作業的國家/地區。
+1. 在&#x200B;_Select您的國家_&#x200B;強制回應視窗中，選取您營運的國家/地區。
 
    付款服務目前針對[五個國家/地區](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience)的所有付款選項提供完整支援。 Payment Services為國家/地區清單中代表的所有其他國家/地區提供快速結帳功能（付款選項的子集）。
 
@@ -128,7 +134,7 @@ ht-degree: 0%
 
 1. 在管理員側邊欄上，前往&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**
 
-   _[!UICONTROL Live onboarding]_&#x200B;按鈕不再可見，您會看到「[!UICONTROL Live payments pending]」文字方塊。
+   _[!UICONTROL Live onboarding]_按鈕不再可見，您會看到「[!UICONTROL Live payments pending]」文字方塊。
 
    在該文字方塊中，系統可能會要求您確認使用PayPal的電子郵件地址，以便完成上線。
 
@@ -154,7 +160,7 @@ ht-degree: 0%
 1. 完成表單。
 1. 銷售團隊的成員將會與您連絡。
 
-或者，您可以透過[business.adobe.com](https://business.adobe.com/tw/resources/payment-services.html)，向Adobe索取付款權益。
+或者，您可以透過[business.adobe.com](https://business.adobe.com/resources/payment-services.html)，向Adobe索取付款權益。
 
 >[!IMPORTANT]
 >
@@ -166,7 +172,7 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**。
 1. 在[首頁]檢視中，按一下&#x200B;**[!UICONTROL Settings]**。 如需詳細資訊，請參閱[首頁](payments-home.md)。
-1. 選取必要的&#x200B;_商家識別碼_，然後將其提交給您的銷售代表，銷售代表將會設定正確的定價層級。
+1. Select需要的&#x200B;_商家識別碼_，並將此識別碼提交給您的銷售代表，銷售代表將設定正確的定價層級。
 
 如需付款交易的詳細資訊，請參閱[層級2與層級3處理](levels-card-payment-transactions.md)。
 
@@ -178,9 +184,9 @@ _生產商家識別碼_&#x200B;已自動產生，並填入[組態](configure-adm
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**。
 1. 在首頁上，按一下頁面右上角的&#x200B;**[!UICONTROL Settings]**。 如需詳細資訊，請參閱[首頁](payments-home.md)。
-1. 在&#x200B;_[!UICONTROL General Configuration]_&#x200B;區段中，將&#x200B;**[!UICONTROL Payment mode]**&#x200B;設為`Production`。
+1. 在&#x200B;_[!UICONTROL General Configuration]_區段中，將&#x200B;**[!UICONTROL Payment mode]**設為`Production`。
 1. 按一下&#x200B;**[!UICONTROL Save]**。
-1. [清除您的快取](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/tools/cache-management){target="_blank"}。
+1. [清除您的快取](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}。
 
    >[!IMPORTANT]
    >

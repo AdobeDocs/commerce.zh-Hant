@@ -8,8 +8,12 @@ TQID: 'https://experienceleague.adobe.com/U1zGAU6vYKjk2tc2KXnvyqnYdbA2HKTCNZSKhH
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
     internal-label: Accounts
@@ -31,7 +35,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '393'
 ht-degree: 0%
@@ -48,7 +52,7 @@ ht-degree: 0%
 
 只有當您的商店符合以下要求時，才可使用網站層級的上線：
 
-- [Commerce Services Connector](https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/integration-services/saas)安裝完成。
+- [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas)安裝完成。
 - PayPal帳戶已連線至全域（預設設定）範圍。
 
 您可以檢查下列欄位是否已填入預設範圍，以確認此動作：
@@ -61,7 +65,7 @@ ht-degree: 0%
 
 ## 啟動網站層級連線
 
-1. 在&#x200B;_Admin_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
+1. 在&#x200B;_Admin_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**並選擇&#x200B;**[!UICONTROL Payment Methods]**。
 1. 在左上角的範圍選取器中，從&#x200B;**[!UICONTROL Default Config]**&#x200B;切換至您想要上線的&#x200B;**[!UICONTROL Website]**。
 1. 按一下&#x200B;**[!UICONTROL Connect different account]**。
 
@@ -71,7 +75,7 @@ ht-degree: 0%
 
 隨即開啟快顯視窗。
 
-1. 從下拉式清單中選取您的&#x200B;**[!UICONTROL Country]**。
+1. 從下拉式清單Select您的&#x200B;**[!UICONTROL Country]**。
 1. 選擇您的上線型別： **[!UICONTROL Basic]**&#x200B;或&#x200B;**[!UICONTROL Advanced]**。
 1. 按一下&#x200B;**[!UICONTROL Next]**。
 
