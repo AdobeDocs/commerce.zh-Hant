@@ -7,9 +7,9 @@ role: Admin, Leader, User
 feature: Payments, Checkout
 recommendations: noDisplay
 nudge: true
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 57d4cdce5c3daceb540ff184036049512d9c3f58
 workflow-type: tm+mt
-source-wordcount: '121'
+source-wordcount: '127'
 ht-degree: 2%
 ---
 
@@ -24,6 +24,9 @@ ht-degree: 2%
   - [安裝 [!DNL Payment Services] 擴充功能](install.md)
   - [連線您的執行個體](connect.md)
   - [設定測試沙箱](sandbox.md)
+  - Hyva實施 {#hyva-implementation}
+    - [Hyva主題](hyva-themes.md)
+    - [Hyva簽出](hyva-checkout.md)
   - [為生產啟用](production.md)
 - 設定[!DNL Payment Services] {#configure}
   - [[!DNL Payment Services]首頁](payments-home.md)

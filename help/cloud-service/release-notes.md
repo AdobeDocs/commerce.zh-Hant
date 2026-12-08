@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
+source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
 workflow-type: tm+mt
-source-wordcount: '10925'
+source-wordcount: '11751'
 ht-degree: 0%
 ---
 # 發行說明
@@ -82,7 +82,104 @@ ht-degree: 0%
 
 進一步瞭解Adobe Unified Experience中的[Commerce Admin](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/start/admin/admin-unified-experience)。
 
-## 2026年12月 — 發行說#1 {#latest}
+## 2026年12月 — 發行說#2 {#latest}
+
+[!BADGE 沙箱]{type=Caution tooltip="列出的專案目前僅在沙箱環境中可用。 Adobe會先在沙箱環境中推出新版本，讓您可以在生產環境中使用該版本之前有時間測試即將推出的變更。"}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+以下專案將於2026年12月8日發佈到生產環境。
+
+>[!BEGINSHADEBOX]
+
+### 附加PDF檔案至自訂電子郵件
+
+[`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST端點現在接受選用的`attachments`陣列，可讓您以電子郵件傳送檔案，例如傳回標籤。<!-- ACCS-2224 -->
+
+1. 上傳具有[預先簽署的上傳端點](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads)的檔案，將`mediaResourceType`設定為`CUSTOM_EMAIL_ATTACHMENT`。
+1. 以選擇性的`filename`傳送上傳在`attachments`陣列中傳回的`key`給收件者。
+
+### 取消選取的訂單專案
+
+新的`POST /V1/orders/:orderId/cancel-items` REST端點會取消選取的訂單專案，而不會影響其餘的訂單。<!-- ACCS-2379, ACCS-2380 -->
+
+取消選取的專案不會作廢付款或觸發整張訂單取消Webhook。
+
+### 識別Webhook中未儲存的購物車專案
+
+處理外總計收集器和稅捐Webhook現在會使用新增至[Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)中的購物車明細鍵，因此應用程式在儲存購物車專案之前可以先處理購物車專案：
+
+* 總計收集器webhook裝載（折扣、自訂費用和專案價格）包含每個購物車專案的`line_key`和`parent_line_key`。
+* 稅捐徵收webhook裝載之`oopQuote.items`中的產品線包含相符購物車專案的`line_key`。<!-- CEXT-7102, ACCS-2275 -->
+* 在料號價格與折扣回應中，依據其`line_key`參考未儲存的料號。 在`price_updates`專案中使用`line_key`而非`item_id`，或在`discount_item_id_array`中使用清單行索引鍵。
+* 處理序外總計收集器webhook裝載中的購物車專案現在包含`is_virtual`，其中包含未儲存的專案。<!-- ACCS-2383 -->
+
+### 列出客戶的訂單編輯鏈結
+
+新的GraphQL `Customer.order_chains`物件會針對目前的商店檢視，列出客戶的訂單編輯鏈結、原始訂單以及從中編輯的每個訂單。 具有最新活動的鏈會先列出。<!-- ACCS-2226, ACCS-2248 -->
+
+若要啟用此功能，請聯絡您的Adobe Commerce客戶成功經理或建立支援票證。
+
+### 將運費標示為無法使用
+
+`plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` webhook回應現在可以包含速率的`error_message`。 店面顯示電信業者有訊息和`available: false`。 電信業者的其他費率仍可使用。 若要隱藏不含訊息的比率，請繼續使用`remove: true`。<!-- ACCS-2359 -->
+
+### 線上退款處理外付款
+
+當您從商業發票建立銷退折讓單時，處理外付款方式現在可以顯示&#x200B;**[!UICONTROL Refund Online]**&#x200B;按鈕。 若要針對付款方式顯示它，請新增`{"key": "allow_online_refunds", "value": "true"}`至付款方式的`custom_config`。<!-- ACCS-2200 -->
+
+新的同步`plugin.magento.out_of_process_payment_methods.api.refund_request.execute` webhook會在Commerce儲存銷退折讓單之前，將退款詳細資料傳送至您的付款應用程式，包括退款是線上還是離線。 您的應用程式可以拒絕退款，或傳回Commerce新增至銷退折讓單作為內部註解的`comment`。 請參閱[處理中的付款退款](https://developer.adobe.com/commerce/extensibility/webhooks/use-cases/oope-refunds)。
+
+### 擷取用於建立管理員訂單的比較產品
+
+新的Admin REST端點會傳回客戶的比較產品，因此使用[!DNL Admin UI SDK]建立的自訂「建立訂單」頁面可將其新增到購物車。
+
+* `GET /V1/customers/:customerId/compare-list/items`會傳回客戶比較清單中的產品。<!-- ACCS-2331 -->
+
+* `GET /V1/customers/:customerId/recently-compared/items`會傳回客戶最近比較的產品。<!-- ACCS-2332 -->
+
+`createCompareList`、`addProductsToCompareList`和`assignCompareListToCustomer` GraphQL變動現在會記錄登入客戶最近比較過的產品，因此這些產品也會出現在管理員建立順序中。<!-- ACCS-2333 -->
+
+此功能需要您[啟用報表](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/config/general/reports)。 導覽至「[!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options]」並檢查下列設定：
+
+* 將&#x200B;**[!UICONTROL Enable Reports]**&#x200B;設為&#x200B;**[!UICONTROL Yes]**
+* 將&#x200B;**[!UICONTROL Enable "Add Product To Compare List" Report]**&#x200B;設為&#x200B;**[!UICONTROL Yes]**
+
+### 設定個別優惠券的到期日
+
+使用特定優惠券的購物車價格規則現在可以為每個優惠券代碼設定到期日。<!-- CCSAAS-5883 -->
+
+若要使用抵用券到期日，請開啟購物車價格規則中的&#x200B;**[!UICONTROL Use individual coupon expiration dates]**。 此選項適用於未自動產生優惠券代碼的[!UICONTROL Specific Coupon]規則。
+
+### 增強功能和錯誤修正
+
+此版本中包括下列選取的增強功能、最佳化和錯誤修正：
+
+* 公司地址REST API現在會在`GET`回應中傳回`is_default`，並在您建立或更新地址時接受它。<!-- USF-4552 -->
+
+* `addProductsToRequisitionList` GraphQL突變現在會在新增產品之前確認請購單清單屬於客戶。<!-- CCSAAS-5854 -->
+
+* 修正B2B公司REST API在傳回成功回應時截斷公司名稱和街道地址的問題。 公司名稱現在支援最多255個字元。<!-- CCSAAS-5581 -->
+
+* 修正透過REST API移動類別時傳回成功，但未將類別置於正確位置的問題。<!-- ACCS-2203 -->
+
+* 修正位址驗證錯誤（包括位址驗證Webhook傳回的錯誤）被通用「位址無法儲存」訊息取代的問題。<!-- CEXT-7068 -->
+
+* 修正`company.addresses.items.custom_attributes`在GraphQL回應中傳回空白陣列的問題。<!-- USF-4541 -->
+
+* 修正新建立公司的「預設使用者」角色未包含檢視公司地址的許可權的問題。<!-- USF-4556 -->
+
+* 修正管理員使用者結束賣家協助的購買工作階段後，客戶無法登入的問題。<!-- USF-4160 -->
+
+* 修正後補庫存和價格警示電子郵件中的產品連結可能使用錯誤URL的問題。<!-- ACCS-2347 -->
+
+* 修正在[!DNL Commerce Admin]中編輯或刪除webhook可能失敗的問題。<!-- CEXT-6965 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026年12月 — 發行說#1
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 

@@ -7,6 +7,12 @@ badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.a
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -23,9 +29,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '698'
+source-wordcount: '710'
 ht-degree: 0%
 ---
 
@@ -37,7 +43,7 @@ ht-degree: 0%
 
 >[!INFO]
 >
-> 如需其他資訊，請參閱我們的[[!DNL Adobe Commerce] 服務聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector)影片。
+> 如需其他資訊，請參閱我們的[[!DNL Adobe Commerce] 服務聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector)影片。
 
 * 如果您&#x200B;*已連線您的執行個體*，透過取得和使用您的API認證並設定Commerce服務，您可以繼續[設定您的測試沙箱](sandbox.md)。
 * 如果您仍&#x200B;*需要連線執行個體*，請參閱本主題中有關[取得API認證](#obtain-api-credentials)和[設定Commerce服務](#configure-commerce-services)的資訊。
@@ -90,7 +96,7 @@ ht-degree: 0%
 
    >[!INFO]
    >
-   > 如需其他資訊，請參閱我們的[[!DNL Adobe Commerce] 服務聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs)影片。
+   > 如需其他資訊，請參閱我們的[[!DNL Adobe Commerce] 服務聯結器](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs)影片。
 
 ## 端點
 

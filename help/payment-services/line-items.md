@@ -7,6 +7,12 @@ exl-id: f690ff94-f83d-4525-9d52-1dea25a71060
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,9 +23,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '690'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]的行專案
@@ -34,7 +40,7 @@ ht-degree: 0%
 
 ## 設定條列專案
 
-行專案預設為[!DNL Payment Services]啟用。 若要設定：
+[!DNL Payment Services]預設為啟用行專案。 請依照下列步驟進行設定：
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄中，瀏覽至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 
@@ -60,7 +66,7 @@ ht-degree: 0%
 
 1. 按一下&#x200B;**活動** > **所有交易**。
 
-1. 選取想要的訂單並檢視其明細專案：
+1. Select所需的訂單並檢視其明細專案：
 
    > 購物者儀表板檢視中的條列專案範例
 
@@ -88,7 +94,7 @@ ht-degree: 0%
 
 | 屬性 | 資料型別 | 說明 |
 | --- | --- | --- |
-| `currency_code` | 字串！ | 識別貨幣的[三字元ISO-4217貨幣代碼](https://developer.paypal.com/api/rest/reference/currency-codes/)。 |
+| `currency_code` | 字串！ | 識別貨幣的[三字元ISO-4217貨幣代碼](https://developer.paypal.com/api/codes/currency)。 |
 | `value` | 字串！ | 表示專案的值。 `currency_code`會決定所需的小數位數（若有的話）。 |
 
 ### `tax`屬性
@@ -97,7 +103,7 @@ ht-degree: 0%
 
 | 屬性 | 資料型別 | 說明 |
 | --- | --- | --- |
-| `currency_code` | 字串！ | 識別貨幣的[三字元ISO-4217貨幣代碼](https://developer.paypal.com/api/rest/reference/currency-codes/)。 |
+| `currency_code` | 字串！ | 識別貨幣的[三字元ISO-4217貨幣代碼](https://developer.paypal.com/api/codes/currency)。 |
 | `value` | 字串！ | 表示專案的值。 取決於每個`currency_code`的所需小數位數。 |
 
 ### `upc`屬性
@@ -156,7 +162,7 @@ ht-degree: 0%
 
 +++
 
-如需這些欄位及其限制的詳細資訊，請參閱明細專案[&#128279;](https://developer.paypal.com/docs/api/orders/v2/#definition-line_item){target=_blank}的PayPal開發人員檔案。
+如需這些欄位及其限制的詳細資訊，請參閱明細專案[&#128279;](https://developer.paypal.com/api/orders/v2/definitions/line_item){target=_blank}的PayPal開發人員檔案。
 
 ## 管理條列專案
 
@@ -168,9 +174,9 @@ Adobe Commerce [會根據各資料列](https://experienceleague.adobe.com/zh-han
 
 +++Adobe Commerce如何計算行專案中的舍入問題
 
-[!DNL Payment Services]的行專案會平衡此舍入問題，因此`unit_amount`或`unit_tax`值與訂單的總金額相對應。 料號可以分割成兩個明細行，以解決此舍入問題：
+[!DNL Payment Services]的行專案解決此舍入問題，讓`unit_amount`或`unit_tax`值與訂單的總金額相對應。 料號可以分割成兩個明細行，以解決此舍入問題：
 
-* 當舍入問題出現在`unit_amount`上時，商家應該會看到此額外明細行的價格差異。
+* 當舍入問題出現在`unit_amount`上時，商家會看到此額外明細行的價格差異。
 * 當舍入問題出現在`unit_tax`上時，個別行專案上不會顯示差異，因為`tax`未顯示在網格中，但只顯示在底部的總計。
 
 +++

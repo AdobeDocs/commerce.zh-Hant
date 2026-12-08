@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,9 +33,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '2458'
+source-wordcount: '2455'
 ht-degree: 0%
 ---
 # 付款選項
@@ -41,7 +47,7 @@ ht-degree: 0%
 根據您在結帳過程中的位置，每種付款方式都有不同的行為：
 
 * 產品頁面 — 專案的產品頁面
-* 迷你購物車 — 當產品已新增至購物車時，按一下購物車圖示即可使用
+* 迷你購物車 — 當產品加入購物車後，按一下購物車圖示即可使用
 * 購物車 — 按一下&#x200B;_從迷你購物車檢視及編輯購物車_&#x200B;即可使用
 * 結帳檢視 — 按一下&#x200B;_從迷你購物車或購物車前往結帳_&#x200B;即可使用
 
@@ -49,13 +55,13 @@ ht-degree: 0%
 >
 >必須完成[!DNL Payment Services]上線才能處理付款。
 
-## 標準與進階付款體驗
+## 標準與進階付款經驗
 
 [!DNL Payment Services]會根據您營運的國家/地區，提供&#x200B;**進階** （完全支援）和&#x200B;**標準** （快速結帳）付款選項和上線流程。
 
 * **進階** — 所有可用的[付款選項](../payment-services/payments-options.md)都適用於目前的[完整支援的國家](compatibility.md#standard-vs-advanced-payment-services-experience)。 在上線以啟用即時付款時，請選取[進階上線選項](../payment-services/production.md#advanced-onboarding)。
 
-* **Standard** — 付款選項（快速結帳） （PayPal信用卡和借記卡）的子集適用於其他支援的國家/地區。 [信用卡欄位](#credit-card-fields)和[Apple Pay](#apple-pay-button)不適用於此上線選項。 在上線以啟用即時付款時，請選取[標準上線選項](../payment-services/production.md#standard-onboarding)。
+* **標準** — 付款選項（快速結帳） （PayPal信用卡和借記卡）的子集適用於其他支援的國家/地區。 [信用卡欄位](#credit-card-fields)和[Apple Pay](#apple-pay-button)不適用於此上線選項。 在上線以啟用即時付款時，請選取[標準上線選項](../payment-services/production.md#standard-onboarding)。
 
 如需完成「進階」和「標準」上線的相關資訊，請參閱[為生產啟用 [!DNL Payment Services] &#x200B;](../payment-services/production.md#complete-merchant-onboarding)。
 
@@ -71,11 +77,15 @@ ht-degree: 0%
 
 [!DNL Fastlane]提供快速、安全且輕鬆的線上付款方式。 在&#x200B;**訪客結帳**&#x200B;期間，您可以安全地儲存您的卡片及運送詳細資料，以便日後更快地進行購買。
 
+>[!NOTE]
+>
+> [Hyva主題](hyva-themes.md#availability-and-limitations)或[Hyva簽出](hyva-checkout.md#availability-and-limitations)相容性模組不支援Fastlane。
+
 * **即時存取認證的購物者**：辨識數百萬回頭的客戶，並能在數秒內完成順暢的付款。
 * **提高收入**：透過更多完成的購買來提高轉換和授權率。
-* **加速簽出**：透過安全、無密碼的登入體驗，減少摩擦。
+* **加速簽出**：透過安全、無密碼的登入體驗，簡化簽出程式。
 
-啟用[!DNL Fastlane]時，[!UICONTROL Credit Card Fields]選項預設為停用。
+啟用[!DNL Fastlane]時，系統預設會停用[!UICONTROL Credit Card Fields]選項。
 
 >[!NOTE]
 >
@@ -100,7 +110,9 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> Apple Pay網域驗證憑證已包含在[!DNL Payment Services]程式碼中。 確認路徑`/.well-known/apple-developer-merchantid-domain-association`傳回200回應代碼。 如需&#x200B;**Apple Pay網域驗證**&#x200B;憑證的詳細資訊，請參閱有關與Apple Pay整合的[PayPal開發人員檔案](https://developer.paypal.com/docs/checkout/apm/apple-pay/#download-and-host-sandbox-domain-association-file)。
+> Apple Pay網域驗證憑證已包含在[!DNL Payment Services]程式碼中。 確認路徑`/.well-known/apple-developer-merchantid-domain-association`傳回200回應代碼。 請參閱[PayPal開發人員檔案以與Apple Pay](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file)整合。
+
+如需有關&#x200B;**Apple支付網域驗證**&#x200B;憑證的詳細資訊。
 
 如需詳細資訊，請參閱[設定](configure-admin.md#apple-pay)。
 
@@ -122,7 +134,7 @@ ht-degree: 0%
 
 將[!DNL Google Pay]整合到您的結帳體驗中，商戶可以從購物者的Google帳戶收集儲存的付款、連絡人及運送資訊，在支援的瀏覽器和應用程式中提供方便且簡化的結帳。
 
-[!DNL Google Pay]僅適用於特定國家或地區以及特定裝置。 如需詳細資訊，請參閱[[!DNL Google Pay] 檔案](https://developer.paypal.com/docs/checkout/apm/google-pay/#link-googlepayintegration)。
+[!DNL Google Pay]僅適用於特定國家或地區以及特定裝置。 如需詳細資訊，請參閱[[!DNL Google Pay] 檔案](https://developer.paypal.com/v5/google-pay/integrate#link-googlepayintegration)。
 
 結帳中的![Google付款按鈕](assets/google-pay-button.png){width="500" zoomable="yes"}
 
@@ -153,17 +165,17 @@ ht-degree: 0%
 
 ### [!DNL PayPal Payment Buttons]
 
-使用PayPal完成購買的[!DNL PayPal payment buttons]會儲存購物者的運送地址、帳單地址和付款詳細資料，以供日後使用。 購物者可以使用PayPal先前儲存或提供的任何付款方式。
+透過[!DNL PayPal payment buttons]，購物者可以使用儲存的付款方式或其他選項PayPal優惠方案結帳。 PayPal可以儲存其送貨和帳單地址以及付款詳細資料，以供日後購買之用。
 
 ![PayPal按鈕](assets/paypal-button.png){width="350" zoomable="yes"}
 
 您可以在存放區組態或[!DNL Payment Services]首頁中設定[!UICONTROL PayPal payment buttons]。
 
-在PayPal的[付款方式檔案](https://developer.paypal.com/docs/checkout/payment-methods/)中，瞭解依國家/地區的付款方式可用性。
+在PayPal的[付款方式檔案](https://developer.paypal.com/payment-methods)中，瞭解依國家/地區的付款方式可用性。
 
 #### [!DNL PayPal]按鈕
 
-客戶可以使用PayPal按鈕輕鬆自信地結帳。
+客戶可以使用PayPal按鈕輕鬆自信地結帳
 
 產品頁面、迷你購物車、購物車和結帳檢視中會顯示[!DNL PayPal]按鈕。
 
@@ -171,7 +183,7 @@ ht-degree: 0%
 
 在[!DNL Payment Services] 2.17.0或更新版本中，商家可以設定PayPal Express結帳的選用商家評論頁面。 此頁面與PayPal付款模式不同，可讓購物者在下訂單前檢閱最終訂單總計及適用條款與條件。
 
-使用[PayPal付款按鈕組態](configure-admin.md#paypal-payment-buttons)中的&#x200B;**[!UICONTROL Skip Review]**&#x200B;來控制此步驟：
+若要控制此步驟，請在[PayPal付款按鈕設定](configure-admin.md#paypal-payment-buttons)中使用&#x200B;**[!UICONTROL Skip Review]**：
 
 * `No` — 購物者在完成PayPal付款模式後，返回商家稽核頁面，並在下單前確認訂單。
 * `Yes` — 已略過商家評論頁面。
@@ -180,9 +192,7 @@ ht-degree: 0%
 
 #### [!DNL Venmo]按鈕
 
-客戶可以使用[Venmo](https://venmo.com/)按鈕結帳。
-
-產品頁面、迷你購物車、購物車和結帳檢視中會顯示[!DNL Venmo]按鈕。
+客戶可以使用[Venmo](https://venmo.com/)按鈕結帳，此按鈕可從產品頁面、迷你購物車、購物車和結帳檢視中看到。
 
 #### PayPal借方或信用卡按鈕
 
@@ -198,7 +208,7 @@ ht-degree: 0%
 
 產品頁面、迷你購物車、購物車和結帳檢視中會顯示[!DNL Pay Later]按鈕。
 
-請參閱PayPal開發人員檔案中有關[稍後付款優惠](https://developer.paypal.com/docs/checkout/pay-later/us/)的資訊。 使用&#x200B;**國家或地區**&#x200B;下拉式清單來選取感興趣的地區。
+請參閱PayPal開發人員檔案中有關[稍後付款優惠](https://developer.paypal.com/pay-later/overview#us)的資訊。 使用&#x200B;**國家或地區**&#x200B;下拉式清單來選取感興趣的地區。
 
 瞭解如何更新[設定](configure-admin.md#paypal-payment-buttons)設定，以停用或啟用[!DNL Pay Later]訊息。
 
@@ -210,9 +220,9 @@ ht-degree: 0%
 
 ### PayPal付款按鈕的伺服器端送貨回呼
 
-PayPal、Pay Later和Venmo付款方法使用[伺服器端送貨回撥](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/)，讓PayPal能夠直接與您的Commerce執行個體通訊，擷取送貨選項並即時計算總計。
+PayPal、Pay Later和Venmo付款方法使用[伺服器端送貨回撥](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module)，讓PayPal能夠直接與您的Commerce執行個體通訊，擷取送貨選項並即時計算總計。
 
-由於運費與稅金會透過回撥動態計算，因此購物者可以在PayPal或Venmo付款模式中直接看到更新的運費選項與總計。 對於PayPal Express結帳，選擇性的[商家稽核頁面](#paypal-express-review-page)是PayPal付款模式之後的獨立步驟，由&#x200B;**[!UICONTROL Skip Review]**&#x200B;控制。
+由於運費與稅金會透過回撥動態計算，因此購物者可以在PayPal或Venmo付款模式中直接看到更新的運費選項與總計。 對於PayPal Express結帳，選用的[商家稽核頁面](#paypal-express-review-page)是PayPal付款模式之後的獨立步驟，由&#x200B;**[!UICONTROL Skip Review]**&#x200B;控制。
 
 >[!NOTE]
 >
@@ -220,11 +230,11 @@ PayPal、Pay Later和Venmo付款方法使用[伺服器端送貨回撥](https://d
 
 ### 僅使用PayPal付款按鈕
 
-若要將您的商店快速進入生產模式，您只能設定&#x200B;_僅_&#x200B;個PayPal付款按鈕（Venmo、PayPal等），而不使用PayPal信用卡付款選項。
+若要讓您的商店快速進入生產模式，您只能設定&#x200B;_僅_&#x200B;個PayPal付款按鈕（Venmo、PayPal等），而不使用PayPal信用卡付款選項。
 
 這可讓您：
 
-* 為您的客戶提供各種付款選項，包括Venmo和PayPal付款按鈕，可選擇關閉PayPal代管卡欄位，並使用現有的信用卡提供者。
+* 提供各種付款選項，包括Venmo和PayPal按鈕，以及停用PayPal代管卡欄位和使用現有信用卡提供者的選項。
 * 使用您現有的信用卡提供者進行信用卡付款，同時使用PayPal的其他付款選項。
 * 在PayPal不支援信用卡付款選項的地區，使用PayPal的付款按鈕。
 
@@ -276,17 +286,17 @@ LPM會根據其帳單地址及其網站的基本貨幣向客戶顯示。 只有�
 
 >[!NOTE]
 >
->付款方式的可用性取決於採購員的位置。 若要進行沙箱測試，請使用[購買者的國家/地區](sandbox.md#buyers-country)設定來模擬不同的區域。 例如，Venmo僅於美國提供。 「先買後付」在美國和英國有售。
+>付款方式的可用性取決於採購員的位置。 若要針對沙箱測試模擬不同區域，請使用[購買者的國家/地區](sandbox.md#buyers-country)設定。 例如，Venmo僅於美國提供。 「先買後付」在美國和英國有售。
 
 ## 簽出選項
 
-透過[!DNL Payment Services]，您可以設定Adobe Commerce的結帳體驗，以最符合購物者的偏好和行為。 信用卡[存放](vaulting.md)和訂單自動作廢等功能，確保客戶能順暢無阻地完成交易。
+若要符合購物者偏好的付款方式，請使用[!DNL Payment Services]設定Adobe Commerce結帳體驗。 信用卡[存放](vaulting.md)和訂單自動作廢等功能，確保客戶能順暢無阻地完成交易。
 
 透過Adobe Commerce和Magento Open Source [!DNL Payment Services]，您有多個可用的結帳體驗。 根據您在結帳過程中的位置，每種付款方式都有不同的行為：
 
 * 產品頁面 — 專案的產品頁面
 
-* 迷你購物車 — 當產品已加入購物車時，按一下購物車圖示即可使用
+* 迷你購物車 — 當產品加入購物車後，按一下購物車圖示即可使用
 
 * 購物車 — 按一下迷你購物車中的「檢視」和「編輯購物車」即可使用
 
@@ -294,10 +304,10 @@ LPM會根據其帳單地址及其網站的基本貨幣向客戶顯示。 只有�
 
 ### 訂單重新計算
 
-當客戶從迷你購物車、購物車或產品頁面進入PayPal結帳流程時，他們可以在PayPal付款模式中檢閱所選的送貨地址。 客戶選取出貨方式之後，會重新計算訂單金額，而客戶可以看到出貨成本與稅捐。 對於PayPal Express結帳，選擇性的[商家稽核頁面](#paypal-express-review-page)可讓客戶在下訂單前稽核最終總計及適用的條款與條件。
+當客戶從迷你購物車、購物車或產品頁面進入PayPal結帳流程時，他們可以在PayPal付款模式中檢閱所選的送貨地址。 客戶選取出貨方式之後，會重新計算訂單金額，而客戶可以看到出貨成本與稅捐。 針對PayPal Express結帳，選擇性的[商家稽核頁面](#paypal-express-review-page)可讓客戶在下訂單前稽核最終總計及適用的條款與條件。
 
 當客戶從結帳頁面進入結帳流程時，系統已知道送貨地址和最終計算的金額，且總計已適當呈現。
 
 免稅期、運費和銷售稅可能因地點而異。 在[!DNL Payment Services]收到送貨地址及費率後，它會快速重新計算所有適用的成本，並在結帳的最後階段適當地顯示這些成本。
 
-在[PayPal的付款方法](https://developer.paypal.com/docs/checkout/payment-methods/){target=_blank}檔案中，瞭解依國家/地區提供的付款方法。
+在[PayPal的付款方法](https://developer.paypal.com/payment-methods){target=_blank}檔案中，瞭解依國家/地區提供的付款方法。

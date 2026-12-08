@@ -1,6 +1,6 @@
 ---
 title: 報告
-description: 使用Admin中的 [!DNL Payment Services] 交易報告，檢閱雲端、內部部署和SaaS部署上Adobe Commerce的授權率、交易結果、回應代碼和趨勢。
+description: 使用Admin中的[!DNL Payment Services]交易報告，檢閱雲端、內部部署和SaaS部署上Adobe Commerce的授權率、交易結果、回應代碼和趨勢。
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # 報告
 
 [!DNL Adobe Commerce]和[!DNL Magento Open Source]的[!DNL Payment Services]為您提供完整的報告，以便您清楚瞭解商店的交易、訂單和付款。
@@ -91,7 +95,7 @@ ht-degree: 0%
 >
 > 交易報告不會包含任何在[!DNL Payment Services]以外進行的擷取。
 
-### 選取資料來源
+### Select資料來源
 
 在「交易」報表檢視中，您可以選取您要檢視其報表結果的資料來源 — **[!UICONTROL Live]**&#x200B;或&#x200B;**[!UICONTROL Sandbox]**。
 
@@ -178,13 +182,13 @@ ht-degree: 0%
 | [!UICONTROL PayPal Transaction ID] | 付款提供者提供的交易ID；僅包含成功交易的值，並包含拒絕交易的破折號。 您可以按一下此ID以存取PayPal交易詳細資訊頁面。 |
 | [!UICONTROL Customer ID] | 訂單的Commerce客戶ID<br> <br>如需詳細資訊，請參閱[客戶資訊](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"}主題。 |
 | [!UICONTROL Transaction Date] | 交易日期時間戳記 |
-| [!UICONTROL Payment Method] | 用於交易的付款型別，包含有關品牌和卡片型別的資訊。 如需詳細資訊，請參閱[卡片型別](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type)；適用於Payment Services 1.6.0或更新版本 |
+| [!UICONTROL Payment Method] | 用於交易的付款型別，包含有關品牌和卡片型別的資訊。 如需詳細資訊，請參閱[卡片型別](https://developer.paypal.com/api/orders/v2/definitions/card_type)；適用於Payment Services 1.6.0或更新版本 |
 | [!UICONTROL Payment Detail] | 提供交易所用付款型別的額外資訊（可用時）。 |
 | [!UICONTROL Card Last Four] | 用於交易的信用卡或借記卡的最後4位數 |
 | [!UICONTROL Result] | 交易的結果 — *[!UICONTROL OK]* （成功交易）、*[!UICONTROL Rejected by Payment Provider]* （由PayPal拒絕）、*[!UICONTROL Rejected by Bank]* （由發行卡的銀行拒絕） |
-| [!UICONTROL Response Code] | 提供付款提供者或銀行拒絕原因的錯誤碼；請參閱[`Rejected by Bank`狀態](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)和[`Rejected by Payment Provider`狀態](https://developer.paypal.com/api/rest/reference/orders/v2/errors/)的可能回應代碼清單和說明。 |
-| [!UICONTROL AVS Code] | 地址驗證服務代碼；付款請求的處理器回應資訊。 如需詳細資訊，請參閱[可能的程式碼和說明清單](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)。 |
-| [!UICONTROL CVV Code] | 信用卡與借記卡的卡片驗證值代碼；如需詳細資訊，請參閱[可能的代碼清單與說明](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)。 |
+| [!UICONTROL Response Code] | 提供付款提供者或銀行拒絕原因的錯誤碼；請參閱[`Rejected by Bank`狀態](https://developer.paypal.com/api/orders/v2/definitions/processor_response)和[`Rejected by Payment Provider`狀態](https://developer.paypal.com/api/orders/v2/error-messages)的可能回應代碼清單和說明。 |
+| [!UICONTROL AVS Code] | 地址驗證服務代碼；付款請求的處理器回應資訊。 如需詳細資訊，請參閱[可能的程式碼和說明清單](https://developer.paypal.com/api/orders/v2/definitions/processor_response)。 |
+| [!UICONTROL CVV Code] | 信用卡與借記卡的卡片驗證值代碼；如需詳細資訊，請參閱[可能的代碼清單與說明](https://developer.paypal.com/api/orders/v2/definitions/processor_response)。 |
 | [!UICONTROL Amount] | 交易的訂單金額 |
 | [!UICONTROL Currency] | 用於交易訂單的貨幣 |
 | [!UICONTROL Type] | [交易 — `Authorize`或`Authorize and Capture`的付款動作](../payment-services/production.md#set-payment-services-as-payment-method) |

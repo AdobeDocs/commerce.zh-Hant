@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -29,9 +35,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '778'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 # 設定測試沙箱
@@ -52,7 +58,7 @@ PayPal沙箱帳戶可讓您在測試模式中使用[!DNL Payment Services]。 Pa
 
       如果您在沙箱PayPal上線流程中建立PayPal沙箱帳戶，您必須[重設您的上線沙箱](#reset-your-sandbox-account)，否則您無法驗證電子郵件。
 
-   1. 選取&#x200B;**[!UICONTROL Business]**&#x200B;作為帳戶型別並按一下&#x200B;**[!UICONTROL Create]**。
+   1. Select **[!UICONTROL Business]**&#x200B;作為帳戶型別，然後按一下&#x200B;**[!UICONTROL Create]**。
    1. 在&#x200B;_[!UICONTROL Sandbox Accounts]_&#x200B;區段中，針對您建立的沙箱帳戶，按一下&#x200B;_[!UICONTROL Manage accounts]_&#x200B;欄中的三個點。
    1. 按一下&#x200B;**[!UICONTROL View/edit account]**。
 
@@ -91,12 +97,12 @@ PayPal沙箱帳戶可讓您在測試模式中使用[!DNL Payment Services]。 Pa
 
 若要重設您的沙箱帳戶：
 
-1. 按一下&#x200B;**[!UICONTROL Reset sandbox]**。 [建立PayPal商務沙箱帳戶](https://developer.paypal.com/docs/api-basics/sandbox/accounts/#create-a-business-sandbox-account)。
+1. 按一下&#x200B;**[!UICONTROL Reset sandbox]**。 [建立PayPal商務沙箱帳戶](https://developer.paypal.com/sandbox-testing/accounts#create-a-sandbox-account)。
 1. 按一下&#x200B;**[!UICONTROL Sandbox onboarding]**&#x200B;並完成下一組步驟。
 
 ## 啟用聯絡電話號碼
 
-聯絡電話號碼可讓您取得PayPal向客戶收集的聯絡電話號碼。 PayPal一律會向PayPal帳戶持有人收集連絡電話號碼，以協助確認其身分並連絡他們以解決其帳戶上的問題，或完成其履行流程。 不過，PayPal不鼓勵直接使用商家的連絡電話號碼，因為這可能對銷售造成負面影響。 如需詳細資訊，請參閱[PayPal取得聯絡電話號碼](https://www.sandbox.paypal.com/businessmanage/preferences/website)檔案。
+聯絡電話號碼可讓您取得PayPal向客戶收集的聯絡電話號碼。 PayPal一律會向PayPal帳戶持有人收集連絡電話號碼，以協助確認其身分並連絡他們以解決其帳戶上的問題，或完成其履行流程。 不過，PayPal不鼓勵直接使用商家的連絡電話號碼，因為這可能對銷售造成負面影響。 如需詳細資訊，請參閱[PayPal取得聯絡電話號碼](https://www.sandbox.paypal.com/unifiedsettings/webPreferences)檔案。
 
 此功能預設為`off`。 啟用後，當客戶在結帳頁面外部完成品牌結帳流程時，商店管理員可以看到電話號碼。
 
@@ -122,7 +128,7 @@ PayPal沙箱帳戶可讓您在測試模式中使用[!DNL Payment Services]。 Pa
 
 1. 將&#x200B;**[!UICONTROL Method]**&#x200B;設為`Sandbox`。
 
-1. 從&#x200B;**[!UICONTROL Buyer's country]**&#x200B;下拉式清單中選取所需的國家/地區。
+1. 從&#x200B;**[!UICONTROL Buyer's country]**&#x200B;下拉式清單中Select所需的國家/地區。
 
 1. 按一下&#x200B;**[!UICONTROL Save Config]**&#x200B;以儲存變更。
 
