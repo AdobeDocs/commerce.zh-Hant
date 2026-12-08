@@ -74,7 +74,7 @@ PCI 3-D Secure (3DS)可讓購買者線上上購買信用卡時，與其信用卡
 
 >[!MORELIKETHIS]
 >
-> * 如需詳細資訊，請參閱設定](configure-admin.md#3ds)中的[3DS。
+> * 如需詳細資訊，請參閱設定[&#128279;](configure-admin.md#3ds)中的3DS。
 > * 請參閱PayPal開發人員檔案中的[測試卡](https://developer.paypal.com/v5/expanded/3d-secure/test-scenarios)，以取得有關3DS測試之特定信用卡的詳細資訊。
 
 ### 卡片存放

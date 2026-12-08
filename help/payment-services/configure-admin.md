@@ -42,7 +42,7 @@ ht-degree: 0%
 
 您可以使用Admin中實用的組態選項自訂[!DNL Payment Services]以符合您的需求。
 
-當您在Admin中為[!DNL Adobe Commerce]和[!DNL Magento Open Source]設定[!DNL Payment Services]時，這些設定會套用至&#x200B;_[!UICONTROL General Configuration]_的_[!UICONTROL Method]_&#x200B;欄位中所設定的環境。 您在設定欄位中所做的任何變更與切換&#x200B;_[!UICONTROL Method]_選取專案無關 — 如果您切換方法，您的選取專案不會重設。
+當您在Admin中為[!DNL Adobe Commerce]和[!DNL Magento Open Source]設定[!DNL Payment Services]時，這些設定會套用至&#x200B;_[!UICONTROL General Configuration]_&#x200B;的_[!UICONTROL Method]_&#x200B;欄位中所設定的環境。 您在設定欄位中所做的任何變更與切換&#x200B;_[!UICONTROL Method]_&#x200B;選取專案無關 — 如果您切換方法，您的選取專案不會重設。
 
 如果您執行含有多個網站的單一Commerce執行個體（以及商店檢視），某些網站可能需要不同的PayPal商家帳戶。 在執行個體設定並上線至全域（預設）範圍後，[!DNL Payment Services]可在管理員中支援網站範圍的PayPal上線。 請參閱[為網站連線其他PayPal帳戶](connect-website-account.md)，以取得先決條件並完成將網站範圍的PayPal帳戶上線的步驟。
 
@@ -50,17 +50,17 @@ ht-degree: 0%
 
 ## 一般設定
 
-在&#x200B;_[!UICONTROL General Configuration]_區段中，設定商家國家/地區、啟用付款服務，並選擇沙箱測試或生產付款。
+在&#x200B;_[!UICONTROL General Configuration]_&#x200B;區段中，設定商家國家/地區、啟用付款服務，並選擇沙箱測試或生產付款。
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
 
-1. 設定&#x200B;_[!UICONTROL Merchant Location]_中的_[!UICONTROL Merchant Country]_&#x200B;欄位。 如果未指定&#x200B;_[!UICONTROL Merchant Country]_，則會使用一般設定的_[!UICONTROL Default Country]_。
+1. 設定&#x200B;_[!UICONTROL Merchant Location]_&#x200B;中的&#x200B;_[!UICONTROL Merchant Country]_&#x200B;欄位。 如果未指定&#x200B;_[!UICONTROL Merchant Country]_，則會使用一般設定的&#x200B;_[!UICONTROL Default Country]_。
 
-1. 若要存取&#x200B;_[!UICONTROL Payment Services]_區段，請展開_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 若要存取&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段，請展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
 
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL General Configuration]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL General Configuration]_&#x200B;區段。
 
 1. 若要啟用商店的[!DNL Payment Services]，請將&#x200B;**啟用**&#x200B;設為`Yes`。
 
@@ -130,8 +130,8 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL Credit Card Fields]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL Credit Card Fields]_&#x200B;區段。
 1. 針對&#x200B;**[!UICONTROL Title]**，輸入文字（如有需要）以變更結帳時顯示的付款方式名稱。
 1. 若要[設定付款動作](production.md#set-payment-services-as-payment-method)，請選取&#x200B;**[!UICONTROL Authorize]**&#x200B;或&#x200B;**授權並擷取**。
 1. 若要優先處理結帳頁面上的付款方法，請在&#x200B;**[!UICONTROL Sort order]**&#x200B;欄位中提供`Numeric Only`值。
@@ -164,8 +164,8 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL Fastlane]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL Fastlane]_&#x200B;區段。
 1. 若要啟用它，請為&#x200B;**[!UICONTROL Enable Fastlane]**&#x200B;選取`Yes` （`No`停用它）。
 
    >[!NOTE]
@@ -190,7 +190,7 @@ ht-degree: 0%
 | [!UICONTROL Enable Fastlane] | 存放區檢視 | 啟用或停用結帳頁面上的[!DNL Fastlane]。 選項： `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Title] | 存放區檢視 | 在結帳期間，新增文字以在「付款方式」檢視中顯示為此付款選項的標題。 預設值為`Credit Card (via Fastlane)`。 選項： [!UICONTROL text field] |
 | [!UICONTROL Payment Action] | 網站 | 指定的付款方式的[付款動作](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods)。 選項： [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
-| [!UICONTROL 3D Secure authentication] | 存放區檢視 | 啟用或停用Fastlane](security.md#3ds)的[3D安全驗證。 選項： [!UICONTROL Always] / [!UICONTROL When Required] / [!UICONTROL Off] |
+| [!UICONTROL 3D Secure authentication] | 存放區檢視 | 啟用或停用Fastlane[&#128279;](security.md#3ds)的3D安全驗證。 選項： [!UICONTROL Always] / [!UICONTROL When Required] / [!UICONTROL Off] |
 | [!UICONTROL Sort order] | 存放區檢視 | 結帳頁面上指定付款方式的排序順序。 `Numeric Only`值 |
 | [!UICONTROL Enable messaging] | 存放區檢視 | 指定在Adobe Commerce中籤出時是否啟用[!UICONTROL Fastlane]品牌。 選項： `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 
@@ -202,8 +202,8 @@ ht-degree: 0%
 >
 >不符合協助工具指引的樣式會回覆為預設設定。
 
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，導覽至_[!UICONTROL Fastlane]_&#x200B;區段。
-1. 展開&#x200B;_[!UICONTROL Advanced Style Settings (optional)]_區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，導覽至&#x200B;_[!UICONTROL Fastlane]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL Advanced Style Settings (optional)]_&#x200B;區段。
 1. 視需要修改設定。
 1. 按一下&#x200B;**[!UICONTROL Save Config]**&#x200B;以儲存變更。
 
@@ -248,8 +248,8 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL Apple Pay]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL Apple Pay]_&#x200B;區段。
 1. 針對&#x200B;**[!UICONTROL Title]**，輸入文字（如有需要）以變更結帳時顯示的付款方式名稱。
 1. 若要[設定付款動作](production.md#set-payment-services-as-payment-method)，請選取&#x200B;**[!UICONTROL Authorize]**&#x200B;或&#x200B;**[!UICONTROL Authorize and Capture]**。
 1. 視需要選取下列選項中的`Yes`，指定在Adobe Commerce中啟用[!DNL Apple Pay]選項的位置：
@@ -284,8 +284,8 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL Google Pay]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL Google Pay]_&#x200B;區段。
 1. （選擇性）在&#x200B;**[!UICONTROL Title]**&#x200B;欄位中輸入新名稱，變更結帳時顯示的付款方式名稱。
 1. [選取&#x200B;**[!UICONTROL Authorize]**&#x200B;或&#x200B;**[!UICONTROL Authorize and Capture]**&#x200B;以設定付款動作](production.md#set-payment-services-as-payment-method)。
 1. 視需要選取下列選項中的`Yes`，指定在Adobe Commerce中啟用[!DNL Google Pay]選項的位置：
@@ -297,7 +297,7 @@ ht-degree: 0%
 1. 若要選擇購物者是否在Google薪資表之後看到單獨的&#x200B;**Google薪資檢閱**&#x200B;頁面，請將&#x200B;**[!UICONTROL Skip Review]**&#x200B;設為`Yes`或`No`。 當設定為`Yes`時，支援的快速流程會在Google工資單&#x200B;**（使用者端送貨回撥）中顯示**&#x200B;送貨方法，且無需額外的稽核步驟即可完成。 設定為`No`時，購物者可以在付款前先在檢閱頁面上確認運費和總計。
 1. 若要啟用&#x200B;**[!UICONTROL 3D Secure authentication]** （預設為`Off`），請選擇`Always`或`When required`。
 1. 若要啟用偵錯模式，請為&#x200B;**[!UICONTROL Debug Mode]**&#x200B;選取`Yes` （`No`停用它）。
-1. 視需要選取&#x200B;**[!UICONTROL Button Color]**、**[!UICONTROL Button Type]**&#x200B;和&#x200B;**[!UICONTROL Button Style]**，以設定&#x200B;_[!UICONTROL Google Pay]_按鈕的外觀。
+1. 視需要選取&#x200B;**[!UICONTROL Button Color]**、**[!UICONTROL Button Type]**&#x200B;和&#x200B;**[!UICONTROL Button Style]**，以設定&#x200B;_[!UICONTROL Google Pay]_&#x200B;按鈕的外觀。
 1. 若要設定高度，請使用&#x200B;**[!UICONTROL Button Style]**&#x200B;中定義之高度的預設值。
 1. 若要儲存變更，請按一下「**[!UICONTROL Save Config]**」。
 1. 導覽至&#x200B;**[!UICONTROL System]** > **[!UICONTROL Cache Management]**，然後按一下&#x200B;**[!UICONTROL Flush Cache]**&#x200B;以重新整理所有無效的快取。
@@ -336,9 +336,9 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL PayPal payment buttons]_&#x200B;區段。
-1. 若要變更結帳時顯示的付款方式名稱，請編輯&#x200B;_[!UICONTROL Title]_欄位。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL PayPal payment buttons]_&#x200B;區段。
+1. 若要變更結帳時顯示的付款方式名稱，請編輯&#x200B;_[!UICONTROL Title]_&#x200B;欄位。
 1. 若要[設定付款動作](production.md#set-payment-services-as-payment-method)，請選取&#x200B;**[!UICONTROL Authorize]**&#x200B;或&#x200B;**[!UICONTROL Authorize and Capture]**。
 1. 若為PayPal Express結帳，將&#x200B;**[!UICONTROL Skip Review]**&#x200B;設為`No`以在購物者下訂單前顯示商家評論頁面，或將`Yes`略過該頁面。
 1. 若要優先處理結帳頁面上的付款方法，請在&#x200B;**[!UICONTROL Sort order]**&#x200B;欄位中提供`Numeric Only`值。
@@ -387,8 +387,8 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL Local Payment Methods]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL Local Payment Methods]_&#x200B;區段。
 1. 針對&#x200B;**[!UICONTROL Active]**，選取`Yes`以啟用LPM，或選取`No`以停用LPM。
 1. 針對&#x200B;**[!UICONTROL Title]**，輸入在結帳時顯示為付款方式名稱的文字。 此標題也會顯示在銷售訂單網格中。
 1. 針對&#x200B;**[!UICONTROL Allowed Payment Methods]**，選取您要提供的付款方式。 可用的方法取決於買家的帳單地址和網站的基本貨幣。
@@ -421,12 +421,12 @@ ht-degree: 0%
 
 ## 按鈕樣式
 
-您也可以設定付款按鈕的&#x200B;_[!UICONTROL Button style]_選項：
+您也可以設定付款按鈕的&#x200B;_[!UICONTROL Button style]_&#x200B;選項：
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**。
 1. 在左側面板中，展開&#x200B;**[!UICONTROL Sales]**&#x200B;並選擇&#x200B;**[!UICONTROL Payment Methods]**。
-1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_區段。
-1. 在&#x200B;_[!UICONTROL Payment Services]_區段中，展開_[!UICONTROL PayPal Smart Button Styling]_&#x200B;區段。
+1. 展開&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;區段。
+1. 在&#x200B;_[!UICONTROL Payment Services]_&#x200B;區段中，展開&#x200B;_[!UICONTROL PayPal Smart Button Styling]_&#x200B;區段。
 1. 若要設定配置，請為&#x200B;**[!UICONTROL Layout]**&#x200B;選取`Vertical`或`Horizontal`
 1. 若要設定顏色，請在&#x200B;**[!UICONTROL Color]**&#x200B;中選取可用的顏色。
 1. 若要設定圖案，請為&#x200B;**[!UICONTROL Shape]**&#x200B;選取`Rectangular`或`Pill`。
@@ -490,7 +490,7 @@ ht-degree: 0%
 
 啟用或停用[信用卡欄位設定](#credit-card-fields)中的3DS。
 
-如需詳細資訊，請參閱安全性](security.md#3ds)中的[3DS。
+如需詳細資訊，請參閱安全性[&#128279;](security.md#3ds)中的3DS。
 
 ## 使用多個PayPal帳戶
 
