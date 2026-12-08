@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b26c1c90a5d88f2a321d5ada807e8f44a0f64342
+source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
 workflow-type: tm+mt
-source-wordcount: '3788'
+source-wordcount: '3813'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension]發行說明
@@ -60,6 +60,12 @@ ht-degree: 0%
 >[!DNL SaaS data export]擴充功能是與[!DNL Live Search]、[!DNL Product Recommendations]及[!DNL Catalog Service]一起自動安裝的模組集合。 您可以使用[!DNL Composer]檢查系統上安裝的版本。 在某些情況下，您可能會想要升級系統上的資料匯出擴充功能，以取得修正或新功能，而不更新Commerce服務版本。
 
 ## 2026版本 {#release-notes-2026}
+
+### 103.6.2版
+
+_2026年12月4日_
+
+![修正](../assets/fix.svg) **已改善API要求的URL驗證。** 此修正可減少認證向非預期目的地公開的風險。<!--MDEE-1495-->
 
 ### 103.6.1版
 

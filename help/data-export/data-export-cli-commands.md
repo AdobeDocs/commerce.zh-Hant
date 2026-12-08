@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # 使用Commerce CLI同步摘要
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 繼續執行中斷的重新同步作業。 僅支援`products`、`productAttributes`和`productOverrides`摘要。
+
+命令沒有查核點。 它會在摘要表格中已存在的最高實體ID之後繼續，因此只有在有限的情況下才可靠。
+
+>[!WARNING]
+>
+>此選項適用於在背景中沒有實體更新（例如，透過cron作業）時的初始重新同步。 具有更高ID的更新實體會新增至摘要表格，而命令會略過該ID下的所有未同步化實體。 在其他情況下，請再次執行完全重新同步。
 
 **範例：**
 
