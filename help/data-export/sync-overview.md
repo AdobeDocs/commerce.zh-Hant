@@ -1,6 +1,6 @@
 ---
 title: 同步資料與SaaS資料匯出
-description: 瞭解 [!DNL SaaS Data Export] 如何在Adobe Commerce執行個體和連線的Commerce服務之間收集及同步資料。
+description: 瞭解[!DNL SaaS Data Export]如何在Adobe Commerce執行個體和連線的Commerce服務之間收集及同步資料。
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # 與SaaS資料匯出同步資料
 
 當您安裝需要資料匯出的[!DNL Adobe Commerce]服務（例如Catalog Service、Live Search或Product Recommendations）時，將會安裝SaaS資料匯出模組的集合，以管理資料收集和同步處理程式。
