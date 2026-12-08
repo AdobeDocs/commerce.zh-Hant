@@ -1,6 +1,6 @@
 ---
 title: 設定即時搜尋
-description: ' [!DNL Live Search] 工作區是用來設定、管理和監視搜尋效能。'
+description: '[!DNL Live Search]工作區是用來設定、管理和監視搜尋效能。'
 exl-id: 07c32b26-3fa4-4fae-afba-8a10866857c3
 TQID: https://experienceleague.adobe.com/RQ6BKo7AknERkwrXylYHNAuD-FDxLvG74nU1YvuVgwE
 product_v2:
@@ -19,13 +19,11 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 127067a1ef47c7d9e51c5792e03b568dd818fe8e
+source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
 workflow-type: tm+mt
-source-wordcount: 2360
+source-wordcount: '2389'
 ht-degree: 0%
-
 ---
-
 # 設定即時搜尋
 
 工作區是您設定、管理和監視[!DNL Live Search]效能的地方。 頂端的功能表可讓您存取每個功能區域中的工具。 可用的功能會反映目前的選單選取範圍。
@@ -38,6 +36,8 @@ ht-degree: 0%
 
 1. Luma — 預設提供資料彙集。
 1. Headless — 視店面實作而定，必須手動設定資料收集。
+
+如需連結的開發人員資源簡介，請參閱Adobe Developer檔案中的[Adobe Commerce店面活動指南](./developer-documentation.md)。 本指南說明店面事件、事件集合和設定。
 
 若要取得有關Headless店面所需新增事件的詳細資訊，請參閱下列檔案：
 
@@ -72,8 +72,8 @@ ht-degree: 0%
 若要允許搜尋屬性，請完成下列步驟：
 
 1. 在管理員中，移至&#x200B;**商店** > *屬性* > **產品**。
-1. 選取您要搜尋的屬性，例如`color`。
-1. 選取&#x200B;**店面內容**&#x200B;並將&#x200B;**在搜尋中使用**&#x200B;設定為`yes`。
+1. Select您要搜尋的屬性，例如`color`。
+1. Select **店面屬性**&#x200B;並將&#x200B;**在搜尋中使用**&#x200B;設定為`yes`。
 
 [!DNL Live Search]也會遵從產品屬性的[權重](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search)，如在Adobe Commerce中所設定。 權重較高的屬性會顯示在搜尋結果中較高的位置。
 
