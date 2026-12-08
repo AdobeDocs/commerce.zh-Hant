@@ -44,7 +44,7 @@ ht-degree: 0%
 1. 使用[信用卡欄位](payments-options.md#credit-card-fields)或任何[PayPal付款按鈕](payments-options.md#paypal-payment-buttons)，完成從商店成功結帳。 請參閱[測試認證](#testing-credentials)，以取得使用假信用卡進行測試的詳細資訊。
 1. 擷取（當您的付款動作是[設定為`Authorize and Capture`](production.md#set-payment-services-as-payment-method)時）、[退款](refunds.md)或[作廢](voids.md)完成的訂單。
 
-如果您的付款動作設為`Authorize`而非`Authorize and Capture`，您也可以[建立訂單的商業發票](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}。
+如果您的付款動作設為`Authorize`而非`Authorize and Capture`，您也可以[建立訂單的商業發票](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}。
 
 1. 在24到48小時內，檢視[付款報表](payouts.md)中的交易與其他資訊。
 
