@@ -1,6 +1,6 @@
 ---
 title: 同步資料與SaaS資料匯出
-description: 瞭解 [!DNL SaaS Data Export] 如何在Adobe Commerce執行個體和連線的Commerce服務之間收集及同步資料。
+description: 瞭解[!DNL SaaS Data Export]如何在Adobe Commerce執行個體和連線的Commerce服務之間收集及同步資料。
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # 與SaaS資料匯出同步資料
 
 當您安裝需要資料匯出的[!DNL Adobe Commerce]服務（例如Catalog Service、Live Search或Product Recommendations）時，將會安裝SaaS資料匯出模組的集合，以管理資料收集和同步處理程式。
@@ -99,7 +97,7 @@ SaaS資料匯出支援三種同步型別：完全同步、部分同步和重試�
 透過部分同步，SaaS資料匯出會自動從Commerce應用程式將更新（例如產品名稱變更或價格更新）傳送至連線的商務服務。
 為了讓部分同步運作，Commerce應用程式需要下列設定：
 
-- [已透過cron工作啟用工作排程](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/installation-guide/next-steps/configuration)
+- [已透過cron工作啟用工作排程](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/next-steps/configuration)
 - 所有SaaS資料匯出索引子都是以`Update by Schedule`模式設定。
 
 ### 重試失敗的專案同步 {#retry-failed-items-sync}
@@ -132,7 +130,7 @@ SaaS資料匯出支援三種同步型別：完全同步、部分同步和重試�
 
 除了HTTP層級失敗之外，`*_resend_failed_items` cron工作也會排程應用程式層級錯誤（例如本機處理失敗或網路中斷）以進行自動重試。
 
-從Commerce管理員的[[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status)頁面監視每個摘要的狀態。
+從Commerce管理員的[[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status)頁面監視每個摘要的狀態。
 
 >[!MORELIKETHIS]
 >
