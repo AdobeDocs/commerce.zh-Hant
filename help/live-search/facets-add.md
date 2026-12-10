@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a652b6d5659dd6d5aede27d771736222b72b9c5e
+source-git-commit: fe34f3ea31f9901fb0710012bf2034f624ad1b28
 workflow-type: tm+mt
-source-wordcount: '622'
+source-wordcount: '620'
 ht-degree: 3%
 ---
 # 新增Facet
@@ -40,7 +40,8 @@ ht-degree: 3%
    * 若要尋找特定的產品屬性，請在&#x200B;*搜尋*&#x200B;方塊中輸入屬性名稱的前幾個字元。 然後，按一下&#x200B;**新增**。
 
      若要設定價格多面向間隔與群組，請參閱[設定](settings.md)。 若要深入瞭解，請前往[Facet型別](facets-type.md)。
-     Facet以遞增順序新增至*動態Facet*&#x200B;清單，且&#x200B;*發佈變更*&#x200B;按鈕可供使用。
+
+Facet已新增至&#x200B;*動態Facet*&#x200B;清單，該清單會依字母順序排序且區分大小寫。
 
 1. 如果找不到您要新增的Facet，請移至&#x200B;**商店** >屬性> **產品**，並確認屬性具有[要當作Facet使用的必要屬性](facets.md)。 如有必要，請更新屬性的下列店面屬性：
 
