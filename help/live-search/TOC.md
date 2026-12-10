@@ -50,4 +50,4 @@ ht-degree: 6%
 - [疑難排解 [!DNL Live Search]](playbook.md)
 - [開發人員指南](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
 - [Storefront活動開發人員檔案](developer-documentation.md)
-- [返回Commerce服務首頁](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [返回Commerce服務首頁](https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/home)
