@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '1448'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # 邊界和限制
@@ -69,7 +69,7 @@ ht-degree: 0%
 - 依預設，您最多可以設定100個可篩選屬性為Facet。 合格的商戶可透過[Adobe支援](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}要求增加最多500個面向；核准須受資格和績效評估的限制。
 - 在一個Facet中，最多可傳回100個值區。 如果您需要傳回100個以上的貯體，請[建立支援票證](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)，讓Adobe能夠分析效能影響，並判斷為您的環境提高此限制是否可行。
 - 動態Facet可能會在大型索引和高序數的索引中造成效能問題。 如果您已建立動態Facet，且發現任何效能降低或頁面未載入時發生逾時錯誤，請嘗試將您的Facet變更為Pined ，以判斷這是否會解決您的效能問題。
-- Stock狀態(`quantity_and_stock_status`)不支援為Facet。 在Admin中，您可以設定[!UICONTROL Display Out of Stock Products] = [!UICONTROL No]以篩選無庫存產品。 `[PLP Widget](plp-styling.md)`模組原本就支援此功能。 如需詳細資訊，請參閱[管理缺貨的產品](manage-out-of-stock-products.md)。
+- Stock狀態(`quantity_and_stock_status`)不支援為Facet。 在雲端基礎結構和內部部署的[!DNL Adobe Commerce]上，您可以在管理員中設定[!UICONTROL Display Out of Stock Products] = [!UICONTROL No]，以篩選無存貨的產品。 [PLP Widget](plp-styling.md)模組原本就支援此功能。 [!DNL Adobe Commerce as a Cloud Service] Admin中沒有此設定，因此請改用`inStock` API篩選器。 如需詳細資訊，請參閱[管理缺貨的產品](manage-out-of-stock-products.md)。
 - 日期型別屬性不支援為Facet。
 - 將屬性新增為Facet後，對該屬性中繼資料所做的任何變更都不會反映在Facet中。
 - 您最多可以有50個可排序的屬性和200個可搜尋的屬性。

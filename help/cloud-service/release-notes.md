@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # 發行說明
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 ### 識別Webhook中未儲存的購物車專案
 
-處理外總計收集器和稅捐Webhook現在會使用新增至[Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)中的購物車明細鍵，因此應用程式在儲存購物車專案之前可以先處理購物車專案：
+處理序外[總計收集器](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items)與[稅捐收集](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) Webhook現在會使用新增至[Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)的購物車行索引鍵，因此應用程式可以在儲存購物車專案之前先處理購物車專案：
 
 * 總計收集器webhook裝載（折扣、自訂費用和專案價格）包含每個購物車專案的`line_key`和`parent_line_key`。
 * 稅捐徵收webhook裝載之`oopQuote.items`中的產品線包含相符購物車專案的`line_key`。<!-- CEXT-7102, ACCS-2275 -->

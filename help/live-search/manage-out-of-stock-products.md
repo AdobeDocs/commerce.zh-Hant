@@ -23,9 +23,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '495'
 ht-degree: 0%
 ---
 # 管理無庫存產品
@@ -40,17 +40,23 @@ Adobe Commerce stock屬性`quantity_and_stock_status`不支援作為Facet，而�
 
 使用下列其中一種方法來隱藏無庫存的產品。
 
-### Commerce設定
+### Commerce設定 {#commerce-configuration}
 
-1.從&#x200B;*管理員*，前往&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**。
+使用庫存設定來隱藏透過PLP Widget的店面查詢中無庫存的產品。
 
-1.將&#x200B;**[!UICONTROL Display Out of Stock Products]**&#x200B;設為&#x200B;**[!UICONTROL No]**。
+>[!IMPORTANT]
+>
+>**[!UICONTROL Display Out of Stock Products]**&#x200B;設定僅適用於[!DNL Adobe Commerce]的雲端基礎結構和內部部署。 [!DNL Adobe Commerce as a Cloud Service] Admin中並未提供此功能。 對於[!DNL Adobe Commerce as a Cloud Service]，請改用[API篩選器](#api-filter)。
+
+1. 從&#x200B;*管理員*，前往&#x200B;**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**。
+
+1. 將&#x200B;**[!UICONTROL Display Out of Stock Products]**&#x200B;設為&#x200B;**[!UICONTROL No]**。
 
 1. 按一下&#x200B;**[!UICONTROL Save Config]**。
 
-當&#x200B;**[!UICONTROL Display Out of Stock Products]**&#x200B;設定為`No`時，[!DNL Live Search]會透過PLP Widget將`inStock = 'no`新增至店面查詢，因此不會傳回無存貨的產品。
+當&#x200B;**[!UICONTROL Display Out of Stock Products]**&#x200B;設定為`No`時，[!DNL Live Search]會透過PLP Widget將`inStock` = `true`篩選器新增至店面查詢，因此不會傳回無存貨的產品。
 
-### API篩選器
+### API篩選器 {#api-filter}
 
 當您直接呼叫[!DNL Live Search] API （GraphQL或REST）時，請明確篩選無庫存的產品，例如：
 

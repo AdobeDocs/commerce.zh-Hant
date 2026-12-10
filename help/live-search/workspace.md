@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # 設定即時搜尋
@@ -196,7 +196,7 @@ ht-degree: 0%
 | 儲存>設定>目錄>目錄>目錄搜尋>最小查詢長度 | 目錄搜尋中允許的最小字元數。 | 是 | 是 |
 | 儲存>設定>目錄>目錄>目錄搜尋>每頁產品網格允許值 | 決定格線檢視中顯示的產品數目。 | 是 | 是 |
 | 商店>設定>目錄>目錄>目錄搜尋>產品每頁格點預設值 | 決定網格檢視中預設每頁顯示的產品數目。 | 是。 最多100個產品 | 是。 最多100個產品 |
-| 儲存>設定>目錄>庫存>顯示無庫存產品 | 顯示無庫存的產品。 | 是 | 是 |
+| 儲存>設定>目錄>庫存>顯示無庫存產品 | 顯示無庫存的產品。 在[!DNL Adobe Commerce as a Cloud Service]管理員中無法使用。 請參閱[管理缺貨的產品](manage-out-of-stock-products.md#api-filter)。 | 是 | 是 |
 | 儲存>組態>幣別>預設顯示幣別 | 用來顯示價格的主要貨幣。 | 是 | 是 |
 | 儲存>組態>一般>貨幣設定>貨幣選項>基本貨幣 | 用於所有線上付款交易的主要幣別。 | 是 | 是 |
 

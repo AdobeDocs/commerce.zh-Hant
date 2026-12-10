@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 09c4e7afffa9cc12bcd7b61bd0678815093d43e6
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ Facet有多種型別，只有在相關時才會出現在&#x200B;*篩選器*&#x20
 
 - 釘選多面 — 最常用的多面可釘選到清單頂端。 其餘的Facet會在釘選Facet之後以&#x200B;*排序型別*&#x200B;順序列出。
 - 動態Facet - [Adobe AI](https://business.adobe.com/tw/ai.html)找到與產品集和查詢最相關的產品屬性。 計算會考量整個目錄的屬性中繼資料，並在查詢時決定與查詢最相關的Facet。
-- 價格Facet — 依價格範圍傳回產品。 您可以在&#x200B;[*設定*](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/settings)工作區上指定選取專案的數目和價格範圍間隔。
+- 價格Facet — 依價格範圍傳回產品。 在&#x200B;[*設定*](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/settings)工作區中，指定每個價格範圍的選取專案數目和間隔值。 預設值為8個選取專案，間隔值為5。 更新設定大約需要15分鐘才會顯示在店面上。
 
 ## Facet標籤
 

@@ -4,9 +4,9 @@ description: 透過識別您的環境、設定必要的標頭、初始化工作�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
 workflow-type: tm+mt
-source-wordcount: '687'
+source-wordcount: '710'
 ht-degree: 1%
 ---
 
@@ -28,7 +28,7 @@ ht-degree: 1%
 | 部署 | 識別碼 | 在哪裡可以找到它 |
 | --- | --- | --- |
 | 雲端基礎結構或內部部署上的[!DNL Adobe Commerce] | 環境ID或SaaS資料空間ID (UUID) | 在Commerce Admin中，前往「**[!UICONTROL System]** > **[!UICONTROL Services]** > **[!UICONTROL Commerce Services Connector]**」，然後選取生產或非生產資料空間。 |
-| [!DNL Adobe Commerce as a Cloud Service] | 租使用者ID或例項ID （短、非UUID值） | 在[!DNL Commerce Cloud Manager]，或店面GraphQL端點或`config.json`的租使用者區段中。 |
+| [!DNL Adobe Commerce as a Cloud Service] | 租使用者ID或例項ID （短、非UUID值）和儲存格ID | 在[!DNL Commerce Cloud Manager]，或店面GraphQL端點或`config.json`的租使用者區段中。 儲存格ID是您的地區。 例如，在北美為`na1`，而歐洲為`eu1`。 |
 | [!DNL Adobe Commerce Optimizer] | 指派的租使用者或執行個體識別碼，以及檢視識別碼(`X-View-Id`) | 與您的[!DNL Adobe Commerce]代表確認這兩個值。 |
 
 ## 步驟2：取得端點 {#get-endpoint}
@@ -39,7 +39,7 @@ ht-degree: 1%
 | --- | --- |
 | 雲端基礎結構或內部部署（生產）上的[!DNL Adobe Commerce] | `https://commerce-storefront.adobe.io/mcp` |
 | 雲端基礎結構或內部部署（沙盒）上的[!DNL Adobe Commerce] | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| [!DNL Adobe Commerce as a Cloud Service] | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
+| [!DNL Adobe Commerce as a Cloud Service] （`<cell-id>`是您的地區，例如`na1`） | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] （生產） | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] （沙盒） | `https://commerce-storefront-sandbox.adobe.io/mcp` |
 
