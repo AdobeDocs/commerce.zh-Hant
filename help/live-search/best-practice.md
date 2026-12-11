@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 41eabd906260d2e48fd86f830ae6ca87c6359e22
 workflow-type: tm+mt
-source-wordcount: '3008'
+source-wordcount: '3023'
 ht-degree: 0%
 ---
 # 最佳實務
@@ -195,7 +195,7 @@ ht-degree: 0%
 
 #### 疑難排解
 
-如果搜尋結果看起來隨機或不相關，請先使用此檢查清單再升級為產品瑕疵：
+如果搜尋結果看起來隨機或不相關，請先使用此檢查清單再升級為產品瑕疵。 如需特定排名案例，例如主要產品排名低於其配件，請參閱[疑難排解 [!DNL Live Search]](playbook.md#relevance)。
 
 1. **檢閱可搜尋的屬性組態：**
 

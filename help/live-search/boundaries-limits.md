@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # 邊界和限制
@@ -125,10 +125,4 @@ ht-degree: 0%
 
 ## 疑難排解
 
-如需[!DNL Live Search]中常見問題的疑難排解說明，請參閱下列知識庫文章：
-
-- [[!DNL Live Search] 目錄未同步](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) — 針對產品目錄資料未在您的Adobe Commerce市集與即時搜尋服務之間正確同步提供解決方案。 本文介紹如何驗證同步處理狀態、識別同步處理錯誤，以及解決資料同步處理問題。
-- [[!DNL Live Search] 儀表板和搜尋結果排名不正確](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) — 解決「即時搜尋」儀表板中顯示的搜尋結果或績效量度未如預期顯示的問題。 本文說明如何疑難排解排名差異與控制面板資料不一致的問題。
-- [[!DNL Live Search] Facet未依字母排序](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) — 解決Facet值以非預期順序（而非依字母順序）出現的問題。 本文提供配置和更正店面多面向排序行為的步驟。
-
-如果您需要其他協助，請連絡[支援](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)。
+如需常見[!DNL Live Search]問題的解決方案，請參閱[疑難排解 [!DNL Live Search]](playbook.md)。
