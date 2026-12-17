@@ -79,7 +79,7 @@ IMS組織的任何成員都可以在https://experience.adobe.com/commerce-migrat
 
 **尋找您的雲端專案識別碼**
 
-[!DNL Adobe Commerce on Cloud Infrastructure]客戶必須提供其[雲端專案識別碼](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/overview#project-overview)。 [!DNL Adobe Commerce on-premises]個客戶可以輸入`N/A`。
+[!DNL Adobe Commerce on Cloud Infrastructure]客戶必須提供其[雲端專案識別碼](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/overview#project-overview)。 [!DNL Adobe Commerce on-premises]個客戶可以輸入`N/A`。
 
 1. 登入[[!DNL Cloud Console]](https://console.adobecommerce.com)。
 1. 從&#x200B;**[!UICONTROL All projects]**&#x200B;清單Select您的專案。
@@ -95,7 +95,7 @@ IMS組織ID為選用，但可協助Adobe將評估報告與您的組織建立關�
 1. 按下&#x200B;**Ctrl+i**&#x200B;以開啟使用者設定檔工具強制回應視窗。
 1. 在&#x200B;**[!UICONTROL User Information]**&#x200B;索引標籤上，複製&#x200B;**[!UICONTROL Current Org ID]**&#x200B;值。
 
-管理員也可以在[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL中[尋找組織ID](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id)。
+管理員也可以在[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL中[尋找組織ID](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/administration/organizations#view-your-organization-id)。
 
 ## 存取移轉評估
 
@@ -376,7 +376,7 @@ Manages custom shipping rate calculations based on customer account tier and ord
     - [技能與提示](https://developer.adobe.com/commerce/extensibility/developer-agent/skills-and-prompts)
     - [使用案例](https://developer.adobe.com/commerce/extensibility/developer-agent/use-cases)
   - [App Builder概觀](https://developer.adobe.com/app-builder/docs/intro_and_overview/)
-  - [適用於Adobe Commerce的App Builder](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
+  - [適用於Adobe Commerce的App Builder](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
   - 入門套件
     - [後端整合入門套件](https://developer.adobe.com/commerce/extensibility/starter-kit/integration/)
     - [結帳入門套件](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/)
