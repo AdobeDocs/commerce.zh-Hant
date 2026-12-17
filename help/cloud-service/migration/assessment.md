@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 26c68c75f9b96aeef811b4310540cc34e602266f
 workflow-type: tm+mt
-source-wordcount: '2707'
+source-wordcount: '2869'
 ht-degree: 0%
 ---
 
@@ -72,6 +72,30 @@ IMS組織的任何成員都可以在https://experience.adobe.com/commerce-migrat
 - 從風險預測性量度計算的移轉複雜性評等（高、Medium或低）
 - 需要規劃移轉計畫的最高影響力後端和店面區域的優先順序檢視
 - 每個自訂模組的說明，可作為AdobeAI開發人員工具的直接輸入
+
+## 要求移轉評估
+
+若要請求移轉評估報告，請完成[Adobe Commerce移轉評估請求](https://forms.cloud.microsoft/r/PA6H3FLbJw)表單。 [!DNL Commerce on Cloud Infrastructure]客戶在提交表單時必須提供其雲端專案ID。
+
+**尋找您的雲端專案識別碼**
+
+[!DNL Adobe Commerce on Cloud Infrastructure]客戶必須提供其[雲端專案識別碼](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/overview#project-overview)。 [!DNL Adobe Commerce on-premises]個客戶可以輸入`N/A`。
+
+1. 登入[[!DNL Cloud Console]](https://console.adobecommerce.com)。
+1. 從&#x200B;**[!UICONTROL All projects]**&#x200B;清單Select您的專案。
+1. 複製區域旁邊列出的13個字元的專案ID。
+
+您也可以執行`magento-cloud project:list`命令以列出您的專案。
+
+**尋找您的IMS組織ID**
+
+IMS組織ID為選用，但可協助Adobe將評估報告與您的組織建立關聯。
+
+1. 登入[[!DNL Adobe Experience Cloud]](https://experience.adobe.com)。
+1. 按下&#x200B;**Ctrl+i**&#x200B;以開啟使用者設定檔工具強制回應視窗。
+1. 在&#x200B;**[!UICONTROL User Information]**&#x200B;索引標籤上，複製&#x200B;**[!UICONTROL Current Org ID]**&#x200B;值。
+
+管理員也可以在[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL中[尋找組織ID](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id)。
 
 ## 存取移轉評估
 
@@ -352,7 +376,7 @@ Manages custom shipping rate calculations based on customer account tier and ord
     - [技能與提示](https://developer.adobe.com/commerce/extensibility/developer-agent/skills-and-prompts)
     - [使用案例](https://developer.adobe.com/commerce/extensibility/developer-agent/use-cases)
   - [App Builder概觀](https://developer.adobe.com/app-builder/docs/intro_and_overview/)
-  - [適用於Adobe Commerce的App Builder](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
+  - [適用於Adobe Commerce的App Builder](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
   - 入門套件
     - [後端整合入門套件](https://developer.adobe.com/commerce/extensibility/starter-kit/integration/)
     - [結帳入門套件](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/)
