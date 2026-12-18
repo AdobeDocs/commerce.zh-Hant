@@ -32,16 +32,16 @@ ht-degree: 3%
 
 - 確認您的部署符合[必要條件](prerequisites.md)。
 - 確定您的店面和[!DNL Adobe Commerce]執行個體是透過HTTPS提供。
-- 僅[!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} [安裝購物者MCP驗證啟用模組](authentication/install-module.md)。
+- 僅[!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} [安裝購物者MCP驗證啟用模組](authentication/install-module.md)。
 - 請確定您的管理員角色可以存取「購物者MCP」頁面。 具有所有資源（例如&#x200B;**[!UICONTROL Administrators]**）存取權的角色已具有存取權。 自訂角色不會自動接收新資源。 請參閱[管理員許可權](#admin-permissions)。
 
 ## 管理員許可權 {#admin-permissions}
 
-購物者MCP在角色資源樹狀結構的最上層新增&#x200B;**[!UICONTROL Agentic Commerce]**&#x200B;資源。 若要將其授與自訂角色，請前往「**[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**」，開啟該角色，然後選取「**[!UICONTROL Role Resources]**」標籤上的資源。 檢視[使用者角色](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles)。
+購物者MCP在角色資源樹狀結構的最上層新增&#x200B;**[!UICONTROL Agentic Commerce]**&#x200B;資源。 若要將其授與自訂角色，請前往「**[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**」，開啟該角色，然後選取「**[!UICONTROL Role Resources]**」標籤上的資源。 檢視[使用者角色](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/user-accounts/permissions-user-roles)。
 
 >[!NOTE]
 >
->[!BADGE 僅限SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service專案（Adobe管理的SaaS基礎結構）。"}每個執行個體都包含預設角色。 **[!UICONTROL Administrators (Default)]**&#x200B;和&#x200B;**[!UICONTROL Integrations (Default)]**&#x200B;擁有所有資源的存取權，包括&#x200B;**[!UICONTROL Agentic Commerce]**。 **[!UICONTROL Developers (Default)]**&#x200B;和&#x200B;**[!UICONTROL Users (Default)]**&#x200B;不包含&#x200B;**[!UICONTROL Agentic Commerce]**&#x200B;資源。 您無法重新命名或刪除預設角色，但可以相同方式編輯其資源。 在您按一下「**[!UICONTROL Save Role]**」之前，請開啟「**[!UICONTROL Role Info]**」標籤，然後按一下「**[!UICONTROL Verify Identity with Adobe IMS]**」旁的「**[!UICONTROL Confirm Identity]**」。 在驗證您的Adobe身分之前，不會儲存角色。
+>[!BADGE 僅限SaaS]{type=Positive url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service專案（Adobe管理的SaaS基礎結構）。"}每個執行個體都包含預設角色。 **[!UICONTROL Administrators (Default)]**&#x200B;和&#x200B;**[!UICONTROL Integrations (Default)]**&#x200B;擁有所有資源的存取權，包括&#x200B;**[!UICONTROL Agentic Commerce]**。 **[!UICONTROL Developers (Default)]**&#x200B;和&#x200B;**[!UICONTROL Users (Default)]**&#x200B;不包含&#x200B;**[!UICONTROL Agentic Commerce]**&#x200B;資源。 您無法重新命名或刪除預設角色，但可以相同方式編輯其資源。 在您按一下「**[!UICONTROL Save Role]**」之前，請開啟「**[!UICONTROL Role Info]**」標籤，然後按一下「**[!UICONTROL Verify Identity with Adobe IMS]**」旁的「**[!UICONTROL Confirm Identity]**」。 在驗證您的Adobe身分之前，不會儲存角色。
 
 | 資源 | 授予的存取權 | 資源ID |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ OAuth 2.0使用者端會識別要求購物者存取權的應用程式。
    | 欄位 | 說明 |
    | --- | --- |
    | **[!UICONTROL Storefront URL]** | 購物者繼續購物車的店面首頁。 |
-   | **[!UICONTROL Sign-in URL]** | 購物者登入以將其帳戶與AI代理連結的店面頁面。 請參閱[步驟3](#sign-in-page)。 [!BADGE 僅限PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}建議值是原生登入頁面(`customer/account/login`)，或是[!DNL Fastly] CDN模組設定了服務ID和API權杖，且[!DNL Fastly]服務路由至[!DNL Edge Delivery Services]時的`customer/login`。 |
+   | **[!UICONTROL Sign-in URL]** | 購物者登入以將其帳戶與AI代理連結的店面頁面。 請參閱[步驟3](#sign-in-page)。 [!BADGE 僅限PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}建議值是原生登入頁面(`customer/account/login`)，或是[!DNL Fastly] CDN模組設定了服務ID和API權杖，且[!DNL Fastly]服務路由至[!DNL Edge Delivery Services]時的`customer/login`。 |
    | **[!UICONTROL Privacy Policy URL]** | 店面的隱私權原則頁面。 |
    | **[!UICONTROL Terms of Service URL]** | 店面的服務條款頁面。 |
 
@@ -142,11 +142,11 @@ OAuth 2.0使用者端會識別要求購物者存取權的應用程式。
 | --- | --- |
 | 由[!DNL Edge Delivery Services]提供支援的Commerce店面 | [準備Commerce Storefront登入頁面](authentication/eds-storefront.md) |
 | 其他Headless店面 | [準備Headless店面登入頁面](authentication/headless-storefront.md) |
-| 僅限Luma店面[!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} | [準備Luma店面登入頁面](authentication/luma-storefront.md) |
+| 僅限Luma店面[!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} | [準備Luma店面登入頁面](authentication/luma-storefront.md) |
 
 ### 在[!DNL Fastly]中路由OAuth 2.0路徑 {#fastly}
 
-僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
+僅[!BADGE 個PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}
 
 您可以在&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;中設定授權伺服器的簽發者。 如果將此欄位保留為空白，伺服器會使用存放區檢視的安全基底URL。
 
@@ -185,8 +185,8 @@ Commerce Services Connector環境會決定登入：發佈至生產環境的生�
 
    | 部署 | 中繼資料URL |
    | --- | --- |
-   | 雲端基礎結構或內部部署[!BADGE 僅限的[!DNL Adobe Commerce]PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} | `https://<store-domain>/.well-known/oauth-authorization-server` |
-   | [!DNL Adobe Commerce as a Cloud Service]僅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service專案（Adobe管理的SaaS基礎結構）。"} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
+   | 雲端基礎結構或內部部署[!BADGE 僅限的[!DNL Adobe Commerce]PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"} | `https://<store-domain>/.well-known/oauth-authorization-server` |
+   | [!DNL Adobe Commerce as a Cloud Service]僅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service專案（Adobe管理的SaaS基礎結構）。"} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
 
    <!-- TBD (SME): Confirm the production public endpoint pattern for Adobe Commerce as a Cloud Service. -->
 
