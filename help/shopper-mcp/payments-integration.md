@@ -4,9 +4,9 @@ description: 透過Shopper MCP Server （含[!DNL Payment Services]）接受[!DN
 role: Admin, Developer
 feature: Storefront, Integration, Payments
 recommendations: noCatalog
-source-git-commit: 8aa7320ff8a7c2c626f7e842ed21c2fd7caf0574
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '438'
 ht-degree: 0%
 ---
 
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->結帳和付款工具處於[搶先存取](early-access.md)狀態。 透過Shopper MCP Server的[!DNL Google Pay]可用於雲端基礎結構或內部部署上的[!DNL Adobe Commerce]以及[!DNL Adobe Commerce as a Cloud Service]。
+>結帳和付款工具處於[搶先存取](early-access.md)狀態。 透過Shopper MCP Server的[!DNL Google Pay]可在雲端基礎結構或內部部署上供[!DNL Adobe Commerce]使用，以及[!DNL Adobe Commerce as a Cloud Service]，僅限北美(NA)、歐盟(EU)、英國(UK)、新加坡(SG)和澳洲(AU)使用。 印度(IN)和日本(JP)尚未提供此功能。
 
 ## 先決條件 {#prerequisites}
 

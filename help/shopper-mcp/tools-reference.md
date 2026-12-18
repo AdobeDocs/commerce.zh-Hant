@@ -4,15 +4,15 @@ description: 檢閱Shopper MCP Server提供的產品探索、購物車管理和�
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
 # 工具參考
 
-購物者MCP伺服器提供產品探索、購物車管理、結帳和付款的工具。 可用的工具取決於您的部署。 檢視部署[&#128279;](overview.md#availability)的可用性。 您連線的即時`tools/list`回應是授權的。
+購物者MCP伺服器提供產品探索、購物車管理、結帳和付款的工具。 可用的工具取決於您的部署。 檢視部署](overview.md#availability)的[可用性。 您連線的即時`tools/list`回應是授權的。
 
 ## 產品探索 {#product-discovery}
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
 ## 結帳與付款 {#checkout}
 
-結帳和付款工具處於[搶先存取](early-access.md)狀態。
+只有北美(NA)、歐盟(EU)、英國(UK)、新加坡(SG)和澳洲(AU)才有[提早存取](early-access.md)的結帳和付款工具。 印度(IN)和日本(JP)尚未提供這些選項。 檢視[地區可用性](early-access.md#regions)。
 
 | 工具 | 用途 | 相依性或附註 |
 | --- | --- | --- |

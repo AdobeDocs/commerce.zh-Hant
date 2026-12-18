@@ -4,9 +4,9 @@ description: 向MCP登入登入登入您的OAuth 2.0授權伺服器和使用者�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 22fcfefc59f343a04e289023495023c6b877f90f
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '2542'
+source-wordcount: '2548'
 ht-degree: 0%
 ---
 
@@ -72,11 +72,7 @@ ht-degree: 0%
 
 ### 依環境的端點 {#endpoints}
 
-| 服務 | 生產 | 沙箱 |
-| --- | --- | --- |
-| 購物者MCP伺服器（代理程式） | `https://commerce-storefront.adobe.io/mcp` | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| MCP登入GraphQL API | 歐盟： `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql`<br>NA： `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
-| MCP驗證伺服器回呼 | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+如需每個區域和環境的「購物者MCP伺服器」、「MCP登入」和「MCP驗證伺服器」端點，請參閱[依區域和環境區分的端點](../connect.md#endpoints)。
 
 >[!TIP]
 >
@@ -218,7 +214,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 登入後，您的授權伺服器會將購物者的瀏覽器重新導向至您具有`code`和`state`或具有`error`和`state`的`redirect_uri`。 在&#x200B;**您的伺服器**&#x200B;上，頁面必須：
 
 1. 將查詢字串&#x200B;**unchanged**&#x200B;轉送至MCP驗證伺服器回呼`GET https://<mcp-auth-server-host>/oauth2/callback?<original-query-string>` （含`Authorization: Bearer <ims-service-token>`）。
-1. 將瀏覽器(`302`)重新導向至其URL有&#x200B;**no** `code`或`state`的結果頁面，並根據結果顯示訊息。 檢視購物者[&#128279;](#shopper-messages)的訊息。 如果購物者重新整理結果頁面，則不會再次傳送回呼。
+1. 將瀏覽器(`302`)重新導向至其URL有&#x200B;**no** `code`或`state`的結果頁面，並根據結果顯示訊息。 檢視購物者](#shopper-messages)的[訊息。 如果購物者重新整理結果頁面，則不會再次傳送回呼。
 
 重新導向處理常式（Node.js和Express）範例：
 
