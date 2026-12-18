@@ -4,9 +4,9 @@ description: 透過MCP登入啟動您的AI代理程式，將代理程式認證�
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 0%
 - 您可以在這裡儲存秘密（代理程式API金鑰），例如秘密管理員。
 - 從商家那裡，您有租使用者識別碼(`X-Environment-Id`)和檢視識別碼(`X-View-Id`)。
 
-請參閱[依環境](aco-merchant.md#endpoints)的端點，以取得購物者MCP伺服器和MCP登入URL。
+如需購物者MCP伺服器和MCP登入URL，請參閱[依區域和環境取得端點](../connect.md#get-endpoint)和[端點](../connect.md#endpoints)。
 
 ## 步驟1：註冊代理程式 {#register-agent}
 

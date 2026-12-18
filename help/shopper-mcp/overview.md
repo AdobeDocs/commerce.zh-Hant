@@ -6,7 +6,7 @@ feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
   - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # 購物者MCP伺服器概述
@@ -77,9 +77,11 @@ MCP使用者端會透過HTTP將JSON-RPC 2.0要求傳送至為目標環境設定�
 
 | 部署 | 支援的區域 | 其他區域 |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | 北美洲(NA)和歐盟(EU) | 即將推出 |
-| [!DNL Adobe Commerce Optimizer] | 北美洲(NA)和歐盟(EU) | 即將推出 |
+| [!DNL Adobe Commerce as a Cloud Service] | 北美(NA)、歐盟(EU)、澳洲(AU)、英國(UK)、新加坡(SG)、印度(IN)和日本(JP) | 即將推出 |
+| [!DNL Adobe Commerce Optimizer] | 北美(NA)、歐盟(EU)、澳洲(AU)、英國(UK)、新加坡(SG)、印度(IN)和日本(JP) | 即將推出 |
 | 雲端基礎結構或內部部署上的[!DNL Adobe Commerce] | 北美(NA) | 所有區域通往北美 |
+
+結帳和支付工具僅在北美(NA)、歐盟(EU)、英國(UK)、新加坡(SG)和澳洲(AU)提供搶先使用的功能。 它們在印度(IN)和日本(JP)尚未提供，包括用於提早存取。 檢視[搶先存取](early-access.md#regions)。
 
 ## 開始使用 {#get-started}
 

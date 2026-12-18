@@ -16,9 +16,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b02fb8e31f4a25cff9e52f64a64812f30d6858b8
+source-git-commit: 9c8173bb695ca408e0a128ab7315b837cf026fa5
 workflow-type: tm+mt
-source-wordcount: '2009'
+source-wordcount: '2059'
 ht-degree: 0%
 ---
 # AEM Assets整合發行說明
@@ -48,6 +48,14 @@ _2025年2月11日_
 ![新問題](../assets/new.svg)現在，商家可以同步產品與類別的影像。
 
 +++
+
+## v1.4.13
+
+_2026年12月14日_
+
+[!BADGE 支援]{type=Informative tooltip="支援"} Adobe Commerce 2.4.6版和更新版本。
+
+![已修正問題](../assets/fix.svg)<!-- Issue ACAP-1368 -->修正從[!DNL AEM Assets]刪除影像時，如果該影像未指派影像角色，則不會從[!DNL Catalog Service]中移除該影像的問題。 這些刪除現在同步至[!DNL Catalog Service]，因此影像不再出現在店面上。
 
 ## v1.4.12
 

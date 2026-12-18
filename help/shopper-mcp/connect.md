@@ -4,9 +4,9 @@ description: 透過識別您的環境、設定必要的標頭、初始化工作�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -42,6 +42,31 @@ ht-degree: 1%
 | [!DNL Adobe Commerce as a Cloud Service] （`<cell-id>`是您的地區，例如`na1`） | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] （生產） | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] （沙盒） | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### 依區域和環境的端點 {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service]和[!DNL Adobe Commerce Optimizer]使用下列MCP登入和MCP驗證伺服器端點進行購物者驗證。 有關「購物者MCP伺服器」端點，請參閱此步驟中的表格。
+
+| 服務 | 生產 | 沙箱 |
+| --- | --- | --- |
+| MCP登入GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`，其中`<region>`是您所在地區的雙字母代碼。 請參閱區域[&#128279;](#registry-endpoints)的MCP登入端點。 | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| MCP驗證伺服器回呼 | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+沙箱環境僅在北美(NA)提供，因此每個區域都使用北美洲沙箱端點。
+
+#### MCP登入端點（依區域） {#registry-endpoints}
+
+使用租使用者所在地區的生產端點：
+
+| 地區 | 生產MCP登入GraphQL API |
+| --- | --- |
+| 北美(NA) | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 歐盟 | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 英國（英國） | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 新加坡（新加坡） | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 澳洲（澳洲） | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 印度(IN) | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 日本(JP) | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## 步驟3：收集標頭值 {#headers}
 

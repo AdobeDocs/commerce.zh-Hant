@@ -4,9 +4,9 @@ description: 讓購物者從AI代理程式登入其[!DNL Adobe Commerce]帳戶�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ Activation會將您的商店註冊到購物者MCP伺服器，這樣AI代理就�
 
 若要停用購物者MCP，請按一下&#x200B;**[!UICONTROL Deactivate]**。  停用不會從登入中移除您的存放區。
 
-Commerce Services Connector環境會決定登入：發佈至生產環境的生產機碼，以及發佈至沙箱的沙箱機碼。
+Commerce Services Connector環境會決定登入：發佈至生產環境的生產機碼，以及發佈至沙箱的沙箱機碼。 如需登入端點，請參閱[依區域和環境區分的端點](connect.md#endpoints)。
 
 ## 步驟5：驗證設定 {#verify}
 
