@@ -49,7 +49,7 @@ ht-degree: 1%
 
 | 服務 | 生產 | 沙箱 |
 | --- | --- | --- |
-| MCP登入GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`，其中`<region>`是您所在地區的雙字母代碼。 請參閱區域](#registry-endpoints)的[MCP登入端點。 | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| MCP登入GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`，其中`<region>`是您所在地區的雙字母代碼。 請參閱區域[&#128279;](#registry-endpoints)的MCP登入端點。 | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
 | MCP驗證伺服器回呼 | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
 
 沙箱環境僅在北美(NA)提供，因此每個區域都使用北美洲沙箱端點。
@@ -124,7 +124,7 @@ X-Store-View-Code: <store-view-code>
 
 1. 呼叫`tools/list`並確認預期的工具已出現。
 
-   工具集因部署、功能啟用和租使用者設定而異。 檢視部署](overview.md#availability)的[可用性。
+   工具集因部署、功能啟用和租使用者設定而異。 檢視部署[&#128279;](overview.md#availability)的可用性。
 
 1. 傳送基本`product_search`要求。
 1. 確認回應包含[!DNL Adobe Commerce Optimizer]的預期存放區檢視或目錄檢視中的產品。
