@@ -60,7 +60,7 @@ MCP使用者端會透過HTTP將JSON-RPC 2.0要求傳送至為目標環境設定�
 
 下列影片顯示示範購物小幫手，它使用Shopper MCP Server將產品探索、購物車管理和結帳整合在一個對話中。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492323?captions=chi_hant)
 
 ## 依部署的可用性 {#availability}
 
