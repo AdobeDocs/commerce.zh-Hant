@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # 發行說明
@@ -82,7 +82,145 @@ ht-degree: 0%
 
 進一步瞭解Adobe Unified Experience中的[Commerce Admin](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/start/admin/admin-unified-experience)。
 
-## 2026年12月 — 發行說#2 {#latest}
+## 2027年1月 — 發行說#1 {#latest}
+
+[!BADGE 沙箱]{type=Caution tooltip="列出的專案目前僅在沙箱環境中可用。 Adobe會先在沙箱環境中推出新版本，讓您可以在生產環境中使用該版本之前有時間測試即將推出的變更。"}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+以下專案已於2027年1月5日發佈到沙箱環境。
+
+>[!BEGINSHADEBOX]
+
+
+### 為私人目錄檢視新增您自己的公開金鑰
+
+新的&#x200B;**[!UICONTROL Public Access Keys]**&#x200B;頁面可讓您新增自己的公開金鑰，並將其指派給目錄檢視，這樣您便可以使用在Commerce外部產生和管理的RSA金鑰組來存取[私人目錄檢視](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/setup/restricted-access-keys)。<!-- COMOPT-2946 -->
+
+### 允許願望清單中有無庫存的產品
+
+新的&#x200B;**[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;設定可讓購物者將無庫存產品儲存在願望清單中，而不用將無庫存產品顯示在店面的其他位置。<!-- ACCS-2409 -->
+
+若要啟用此設定，請瀏覽至[!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options]，並將&#x200B;**[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;設為&#x200B;**是**。
+
+### 從店面取消選取的訂單專案
+
+新的`cancelOrderItems` GraphQL突變可讓登入的客戶取消他們自己的訂單上選取的專案： <!-- ACCS-2447 -->
+
+這個變動需要您啟用商店的[訂單取消](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow)。
+
+### 建立未付商業發票並記錄外部付款
+
+您現在可以在不擷取付款的情況下以&#x200B;**暫緩**&#x200B;狀態建立商業發票，然後在您從Commerce外部收款後記錄付款。<!-- ACCS-2227 -->
+
+* 若要建立未付發票，請在`POST /V1/order/:orderId/invoice`要求中將`deferred_payment`設定為`true`。 此設定會覆寫`capture: true`。
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* 收取付款後，請傳送不含金額的`POST /V1/invoices/:invoiceId/capture`要求。 Commerce會記錄完整商業發票金額的付款，並更新商業發票、訂單及付款總計，而不需連絡付款提供者。
+
+### 識別順序事件的管理員使用者
+
+事件訂閱現在可以包含進行變更的管理員使用者的使用者名稱和電子郵件。 使用`context_admin_user.get_username`和`context_admin_user.get_email`做為[內容欄位](https://developer.adobe.com/commerce/extensibility/events/context-fields)來源，例如`observer.sales_order_save_after`和`observer.sales_order_status_history_save_after`訂閱中。<!-- ACCS-1889 -->
+
+### 透過GraphQL擷取訂單編輯鏈
+
+`customer.order_chains` GraphQL查詢會傳回客戶的訂單編輯鏈結。 鏈結是原始訂單，且每個訂單都是從中編輯的。<!-- ACCS-2226 -->
+
+`OrderChain`包含下列專案：
+
+* `anchor_number`、`order_count`和`order_numbers`會識別原始訂單，並列出鏈結中的訂單。
+* `items`合併鏈中每個訂單的明細行料號，包含訂購數量、開立商業發票、出貨及退款數量。<!-- ACCS-2248 -->
+* `current_order_number`和`current_order`傳回鏈結中的最新順序，`original_order`傳回原始順序，`orders`傳回鏈結中的每一個順序，最舊先傳回。<!-- ACCS-2318 -->
+* `totals`會傳回鏈結中每個訂單的彙總銷售總計。<!-- ACCS-2226 -->
+
+對於B2B公司使用者，`order_chains`和`chain_totals`遵循與`customer.orders`查詢相同的公司訂單可見性規則。<!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>此功能預設為停用。 若要啟用此功能，請聯絡您的Adobe Commerce客戶成功經理或建立支援票證。
+
+### 透過REST儲存其他退貨原因
+
+`POST /V1/returns`和`PUT /V1/returns/:id` REST端點現在接受並傳回專案上的`reason_other`。 此欄位儲存當專案原因為&#x200B;**Other**&#x200B;時說明傳回的文字。<!-- ACCS-2348 -->
+
+### 將購物者傳送至AI代理的正確登入頁面
+
+[!DNL Commerce Shopper MCP Server]現在會收到每個商店檢視的登入URL，因此AI代理程式會將購物者傳送至其帳戶所在網站的登入頁面。 請參閱[設定店面設定](/help/shopper-mcp/authentication.md#storefront-settings)。<!-- AGENTCOM-2780 -->
+
+### 設定核取方塊和多選束選項的使用者定義數量
+
+在[!DNL Commerce Admin]中，您現在可以在&#x200B;**[!UICONTROL Checkbox]**&#x200B;與&#x200B;**[!UICONTROL Multiple Select]**&#x200B;組合選項中選取&#x200B;**[!UICONTROL User Defined]**&#x200B;以進行選取。 然後，當購物者將套件組合新增至購物車且有`addProductsToCart`個GraphQL突變時，可以設定每個選定產品的數量。<!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>此功能預設為停用。 若要啟用此功能，請聯絡您的Adobe Commerce客戶成功經理或建立支援票證。
+
+### 在管理網格中顯示銷退折讓單自訂屬性
+
+[!DNL Admin UI SDK]應用程式現在可以使用[銷退折讓單自訂屬性格線欄](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns)，在銷退折讓單格線中顯示銷退折讓單自訂屬性。<!-- ACCS-2157 -->
+
+篩選這些欄需要銷退折讓單自訂屬性篩選，預設為停用。 若要啟用此功能，請聯絡您的Adobe Commerce客戶成功經理或建立支援票證。
+
+### 訂閱電子報訂閱事件
+
+您現在可以訂閱`observer.newsletter_subscriber_save_after`事件以接收Newsletter訂閱者變更。 事件承載包括`subscriber_id`、`store_id`、`customer_id`、`subscriber_email`、`subscriber_status`和`change_status_at`。<!-- ACCS-2186 -->
+
+事件裝載中的敏感值（例如密碼和權杖）與雲端基礎結構及內部部署上的[!DNL Adobe Commerce]一樣，都使用[遮罩](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads)。
+
+### 切換管理員訂單的購物車貨幣
+
+新的`PUT /V1/carts/:cartId/currency` Admin REST端點會將購物車切換為商店允許的其他貨幣，例如Admin **[!UICONTROL Create New Order]**&#x200B;頁面上的貨幣選擇器。<!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### 更新訂單專案自訂屬性
+
+新的`POST /V1/orders/items/:itemId/customAttributes` REST端點在現有訂單專案上新增、更新或移除自訂屬性。<!-- ACCS-2304 -->
+
+* 傳送`customAttributes`陣列中的屬性。 屬性與`attribute_code`相符，而且未包含在要求中的屬性會保留。
+* 傳送空白值以移除屬性。
+
+### 增強功能和錯誤修正
+
+此版本中包括下列選取的增強功能、最佳化和錯誤修正：
+
+* `ProductReview` GraphQL型別現在包含`product_sku`、`product_name`和`product_url_key`。<!-- ACCS-2291 -->
+
+* 當已停用商店的補貨或價格警示時，`subscribeProductAlertStock`和`subscribeProductAlertPrice` GraphQL變動現在會傳回錯誤。<!-- ACCS-2450 -->
+
+* 改善傳回許多訂單或專案的GraphQL訂單查詢效能，例如`customer.orders`和`guestOrder`。<!-- ACCS-2531 -->
+
+* 修正儲存包含特殊字元的網站、商店和商店檢視名稱的問題。<!-- ACCS-2558 -->
+
+* 現在，當產品未指派給任何網站時，透過REST API將產品新增到購物車會失敗。
+
+* 修正變更存放區根類別傳回錯誤的問題。<!-- PR #2196 (no ticket) -->
+
+* 修正儲存包含許多選項和選擇的套件組合產品失敗的問題。<!-- ACCS-2553 -->
+
+* 修正刪除可設定產品時，購物車可能會留下隱藏專案以及錯誤數量和總計，進而封鎖結帳的問題。<!-- ACCS-2585, AC-20513 -->
+
+* 改善刪除可協商報價中的產品的功能。<!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026年12月 — 發行說#2
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
