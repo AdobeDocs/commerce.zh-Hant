@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 672e67ef99d52c942013a880ecfec0da31e76756
+source-git-commit: 8b963387fd56464fe0f8a87ccff3e3f0151d6338
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3281'
 ht-degree: 0%
 ---
 # [!DNL Commerce Storefront Catalog Service]發行說明
@@ -61,6 +61,13 @@ ht-degree: 0%
 支援最新版本。 隨附舊版發行說明以供參考。
 
 ## 店面目錄服務
+
+### 2026年12
+
+**發行日期**： 2026年12月22日
+
+![新](../assets/new.svg) **新`dataType`欄位** — 目錄服務GraphQL API現在包含了`ProductViewAttribute`型別上的`dataType` (`String`)欄位，所以店面消費者在呈現產品屬性時可以識別屬性的已儲存資料型別。 當型別中繼資料遺失或未知時，欄位會傳回`UNKNOWN_DATA_TYPE`，而不是從屬性值推斷型別。 對於雲端基礎結構(PaaS)上的Adobe Commerce，該欄位可供使用，但資料擷取尚未填入型別中繼資料，因此消費者應該預期`UNKNOWN_DATA_TYPE`。 傳回已儲存的資料型別取決於填入此中繼資料的資料擷取。<!--DATA-7208-->
+
 
 ### 2026年8月
 

@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 3968a572a628342334fe760526e81ab089b86904
+source-git-commit: f8b9f3f5798a3d5068b9f0e8ca3df78d7f677893
 workflow-type: tm+mt
-source-wordcount: '1960'
+source-wordcount: '2030'
 ht-degree: 0%
 ---
 # 發行說明
@@ -37,7 +37,19 @@ ht-degree: 0%
 * [[!DNL Adobe Commerce Optimizer Studio]](overview.md#quick-tour)的新功能及改進專案。
 * 更新[資料擷取REST API](https://developer.adobe.com/commerce/services/reference/rest/)和店面目錄資料擷取[&#128279;](https://developer.adobe.com/commerce/services/reference/graphql/)的GraphQL API。
 
-  {{aco-api-updates-and-dropins}}
+{{aco-api-updates-and-dropins}}
+
+## 2026年12
+
+>[!BEGINSHADEBOX]
+
+_2026年12月22日_
+
+![新的](../assets/new.svg) **查詢產品屬性資料型別** — 現在CCDM的目錄服務GraphQL API在`ProductViewAttribute`型別上包含`dataType` (`String`)欄位，所以店面消費者可以識別屬性的已儲存資料型別，並選擇如何剖析和格式化其值。 型別不是從屬性值推斷出來的。 當型別中繼資料遺失或未知時，欄位會傳回`UNKNOWN_DATA_TYPE`，因此請在程式碼中包含備援。<!--DATA-7208-->
+
+{{aco-release}}
+
+>[!ENDSHADEBOX]
 
 ## 2026年11月
 
