@@ -4,7 +4,7 @@ description: 診斷並解決[!DNL Adobe Commerce Optimizer Connector]中因同�
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 feature: Integration, Configuration
-badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"
+badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -37,9 +37,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 012ab087be50faf10a24cae58a9adc4b46ef7a08
 workflow-type: tm+mt
-source-wordcount: '646'
+source-wordcount: '703'
 ht-degree: 0%
 ---
 
@@ -51,11 +51,11 @@ ht-degree: 0%
 
 **問題：** **[!UICONTROL Data Feed Sync Status]**&#x200B;頁面報告同步處理成功，但產品、價格等未如預期在[!DNL Adobe Commerce Optimizer]中顯示。
 
-**原因：**&#x200B;成功的摘要狀態表示擷取端點已接受資料，而不是表示資料已完成透過[!DNL Adobe Commerce Optimizer]的傳播。 內嵌後可能需要幾分鐘的時間才會傳播。
+**原因：**&#x200B;成功的摘要狀態表示擷取端點已接受資料，而不是資料已完成傳播至[!DNL Adobe Commerce Optimizer]。 未快取的查詢通常會在3分鐘內反映更新。 透過店面或CDN快取提供的變更最多可能需要20分鐘才會顯示。
 
 **解決方案：**
 
-- 請稍候幾分鐘，然後重新整理[!DNL Adobe Commerce Optimizer]檢視。
+- 傳輸和任何店面或CDN快取最多允許20分鐘重新整理，然後重新載入[!DNL Adobe Commerce Optimizer]檢視。 未快取的查詢通常會在3分鐘內更新。 如果20分鐘後資料仍遺失，請繼續下列檢查，並在無法解析時開啟支援票證。
 - 確認[!DNL Adobe Commerce]中設定的租使用者ID符合您正在檢查的[!DNL Commerce Optimizer]環境。
 - 確認已在[!DNL Commerce Optimizer]中選取正確的[目錄來源](../../optimizer/setup/catalog-sources.md) （商店檢視代碼）或價格簿。
 
